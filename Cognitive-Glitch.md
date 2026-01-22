@@ -12,6 +12,19 @@ Cognitive Glitch = kegagalan sistem AI dalam memahami realitas sosial-budaya, ya
 
 Ini adalah kegagalan sistemik dalam cara AI dirancang, dilatih, dan diintegrasikan dalam keputusan vital.
 
+Sensor (drone/radar/ISR)
+↓
+Data Ingestion & Preprocessing
+↓
+AI/ML Inference (Object Detection, Pattern-of-Life)
+↓
+Prioritization & Scoring
+↓
+Human Validation
+↓
+Action (Tempest, Strike, Interdiction)
+
+
 ### 🔹  Kenapa Penting Dipahami dan Didokumentasikan?
 
 Karena:
