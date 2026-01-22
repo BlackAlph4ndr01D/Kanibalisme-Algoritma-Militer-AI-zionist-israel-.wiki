@@ -18,14 +18,8 @@ Cognitive Glitch = kegagalan sistem AI dalam memahami realitas sosial-budaya, ya
 | 📥 Data Ingestion & Preprocessing | Normalisasi, pembersihan, integrasi data multi-sumber.       | Distorsi konteks; hilangnya nuansa perilaku manusia.         |
 | 🤖 AI/ML Inference            | Object detection, pattern-of-life analysis.                 | Aktivitas sipil ditafsirkan sebagai ancaman; salah identitas
 
-flowchart TD
-    A[🛰️ Sensor (Drone/Radar/ISR)] --> B[📥 Data Ingestion & Preprocessing]
-    B --> C[🤖 AI/ML Inference<br>(Object Detection, Pattern-of-Life)]
-    C --> D[📊 Prioritization & Scoring]
-    D --> E[👤 Human Validation]
-    E --> F[⚡ Action<br>(Tempest, Strike, Interdiction)]
 
-
+ 
 
 ### 🔹  Kenapa Penting Dipahami dan Didokumentasikan?
 
