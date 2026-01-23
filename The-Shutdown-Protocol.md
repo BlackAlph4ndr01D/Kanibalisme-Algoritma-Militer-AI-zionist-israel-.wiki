@@ -1,8 +1,8 @@
  
 ## Algorithmic Cannibalism in Autonomous Strike Systems
 
-Audit Report: Algorithmic Cannibalism in Autonomous Strike Systems
-Overview
+***Audit Report: Algorithmic Cannibalism in Autonomous Strike Systems
+Overview***
 Analisis mengenai kegagalan sistemik pada AI militer yang beroperasi menggunakan logika probabilitas tinggi tanpa verifikasi identitas mutlak.
 
 The Logic Collision
