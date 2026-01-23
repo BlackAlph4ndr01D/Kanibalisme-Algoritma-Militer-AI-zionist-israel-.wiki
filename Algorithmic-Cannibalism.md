@@ -38,4 +38,4 @@
 - Kesalahan tidak diperbaiki, malah diperkuat → korban sipil meningkat.  
 - Inti masalah: AI dipakai sebagai mesin legitimasi, bukan alat bantu manusia.
 
-[[Home]] >> [[Hidden  Failure Index and Audit]]
+[[Home]] >> [[Hidden Failure Index and Audit]]
