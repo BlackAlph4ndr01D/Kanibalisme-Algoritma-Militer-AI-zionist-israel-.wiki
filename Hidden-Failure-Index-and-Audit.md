@@ -1,6 +1,6 @@
-# Hidden Failure Index  
-## What the World Was Never Allowed to Audit
+### Hidden Failure Index  and  What the World Was Never Allowed to Audit
 
+ 
 > Dokumen ini memetakan kegagalan sistemik AI militer Zionis Israel yang tidak pernah diaudit secara independen, tidak diungkap ke publik, dan disamarkan oleh narasi “precision warfare” dan “ethical AI”.
 
 ---
