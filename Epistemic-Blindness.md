@@ -38,4 +38,4 @@
 - Sistem hanya melihat angka, bukan manusia.  
 - Inilah inti kegagalan algoritma militer Israel: legitimasi kekerasan melalui kebutaan epistemik.
 
-[[Home]]
+[[Home]] [[Hidden Failure Index and Audit]]
