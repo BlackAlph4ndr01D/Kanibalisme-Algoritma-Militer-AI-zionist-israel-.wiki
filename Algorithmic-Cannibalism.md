@@ -38,4 +38,4 @@
 - Kesalahan tidak diperbaiki, malah diperkuat → korban sipil meningkat.  
 - Inti masalah: AI dipakai sebagai mesin legitimasi, bukan alat bantu manusia.
 
-[[Home]] >> [[Hidden  Failure https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/blob/main/lists/drones.md and Audit]]
+[[Home]] >> [[Hidden  Failure Ibdex and Audit]]
