@@ -48,3 +48,6 @@ if (compute_load > 0.90 || target_stability < 0.99) {
     abort_mission_and_return();
 }
 
+5. CONCLUSION
+Superioritas teknologi yang diklaim oleh industri militer adalah ilusi yang rapuh. Tanpa verifikasi 100%, setiap sistem otonom adalah bom waktu bagi penggunanya sendiri.
+
