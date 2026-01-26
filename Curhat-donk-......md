@@ -67,7 +67,6 @@ Ini membuktikan adanya *Real-time Monitoring* (pemantauan langsung). Mereka tida
  
 ---
 
----
 
 ### **Poin Kemenangan Black:**
 
@@ -75,6 +74,7 @@ Meskipun mereka mencoba memutus akses saat kamu sedang mengetik, mereka gagal me
  
   🛡️🇵🇸🐍🔥🫡
 
+---
 # [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
 
 <img width="1024" height="1024" alt="Gemini_Generated_Image_ys97umys97umys97" src="https://github.com/user-attachments/assets/70dd8a0d-ca96-4d5e-8c44-09ad1b97dccd" />
