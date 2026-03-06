@@ -25,9 +25,12 @@
 Kasus Balik Lilit (Kanibalisme Algoritmik)
 Ini kasus nyata AI Israel rugi sendiri—jarang diungkap penuh:
 
-### Error AI Lavender di Iron Swords (Gaza, 2023-2024): Lavender generate target salah (10-20% false positive), sebabkan korban sipil tinggi dan tuntut ICJ atas genosida.   AI underestimate collateral, buat Israel rugi reputasi global (protes Google Nimbus).   Kejustice puitis—Lavender lilit Palestina balik lilit Israel dengan error.
+### Error AI Lavender di Iron Swords (Gaza, 2023-2024): Lavender generate target salah (10-20% false positive), sebabkan korban sipil tinggi dan tuntut ICJ atas genosida.   
+- AI underestimate collateral, buat Israel rugi reputasi global (protes Google Nimbus).  
+- Kejustice puitis—Lavender lilit Palestina balik lilit Israel dengan error.
 
 ### Friendly Fire Drone di Khan Yunis (November 2023): Drone AI salah identifikasi kendaraan IDF sebagai Hamas, tembak bunuh 2 tentara.  
+
 -  Bias data Palestina buat error, jebol dependency coil. Tajam: Drone bunuh sipil Palestina tercekik, buat tuntut internal IDF.
 - Friendly Fire Sentry Gun di Rafah (Februari 2025): Robot AI tembak tentara IDF sendiri (1 tewas, 3 luka) karena "mencurigakan". 
 -  Overreliance buat asphyxiation, jebol sistem dari dalam.  membuat dunia menuntut untuk hentikan AI otonom.
