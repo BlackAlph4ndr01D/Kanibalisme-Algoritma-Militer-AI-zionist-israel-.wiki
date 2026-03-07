@@ -12,4 +12,4 @@
 
   Phase 1 ini fondasi—expose grip awal buat dunia tuntut hentikan sebelum lilit total!  
 
-# [[Phases Anaconda Protocol evolusi]]
+#  [Phases Anaconda Protocol evolusi](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Phases--Anaconda-Protocol-evolusi)
