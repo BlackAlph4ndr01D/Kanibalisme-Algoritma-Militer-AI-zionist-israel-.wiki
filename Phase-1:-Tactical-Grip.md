@@ -1,5 +1,5 @@
  
-### Phase 1 — Tactical Grip (Pegangan Taktis: Pelukan Awal yang "Manis" Tapi Mulai Melilit) 🐍🤗
+### Phase 1 — Tactical Grip (Pegangan Taktis: Pelukan Awal yang "Manis" Tapi Mulai Melilit) 🐍 
 
 - Detail lebih dalam: Phase ini dimulai saat AI masih sebagai "alat bantu" sederhana untuk ISR (Intelligence, Surveillance, Reconnaissance), targeting, pattern of life (pola hidup), dan risk scoring—manusia merasa pegang kendali penuh karena AI cuma "saran" awal yang bisa diabaikan. 
 
@@ -12,4 +12,4 @@
 
   Phase 1 ini fondasi—expose grip awal buat dunia tuntut hentikan sebelum lilit total!  
 
-# [[Phases Anaconda Protocol Evolusi]]
+# [[Phases Anaconda Protocol evolusi]]
