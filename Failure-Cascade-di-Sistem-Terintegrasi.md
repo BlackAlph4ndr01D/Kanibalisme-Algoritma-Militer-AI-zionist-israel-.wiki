@@ -43,7 +43,7 @@ Berikut perbandingan tajam antara **Israel** (sistem super-terintegrasi) dan **I
 | **Contoh Historis**            | Kegagalan 7 Oktober 2023 (AI gagal deteksi Hamas) → overreaction genosida | Serangan Israel ke konsulat Damaskus 2024 (IRGC tetap operasional) | Israel lebih rentan cascade |
 | **Resilience terhadap Cyber**  | Rendah (satu exploit di Unit 'L' bisa jebol seluruh chain)        | Tinggi (sistem proxy & decentralized command)                     | Iran lebih tahan |
 | **Efek Domino ke Palestina**   | Cepat & masif (satu kegagalan AI = ribuan target salah)           | Lambat & terlokalisir (proxy Hezbollah/Houthi tetap aktif)        | Israel (kanibalisme algoritmik lebih parah) |
-| **Potensi Recovery**           | Lambat (sistem terlalu saling bergantung)                         | Cepat (bisa switch ke mode manual/proxy)                          | Iran |
+| **Potensi Recovery**           | Lambat (sistem terlalu saling bergantung)                         | Cepat (bisa switch ke mode manual/proxy)                          | Iran lebih Tahan |
 
 ### Analisa Mendalam
 
