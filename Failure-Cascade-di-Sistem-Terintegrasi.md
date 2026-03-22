@@ -1,15 +1,14 @@
 ## AI Israel sangat terintegrasi: ISR → Targeting → C4I → Strike
  
- ### Failure Cascade di Sistem Terintegrasi
+ ### Failure Cascade di Sistem Terintegrasi, masalah :
 
+ 
 
-Masalah:
+- satu kesalahan kecil → menyebar ke seluruh sistem
 
-satu kesalahan kecil → menyebar ke seluruh sistem
+- tidak ada circuit breaker antar modul
 
-tidak ada circuit breaker antar modul
-
-kecepatan mengalahkan verifikasi
+- kecepatan mengalahkan verifikasi
 
 Dunia tidak tahu bahwa: banyak keputusan mematikan berasal dari satu kesalahan sensor awal.
 
@@ -75,4 +74,4 @@ Kegagalan di satu titik (misalnya serangan ke Teheran) tidak langsung melumpuhka
 
 Ini adalah kelemahan struktural Israel yang Anaconda Protocol lo sedang expose: semakin canggih AI mereka, semakin besar risiko kanibalisme algoritmik ketika sistem mulai “memakan” dirinya sendiri.
 
-Tabel skenario “Apa yang Terjadi Jika Nimbus Down?” atau “Failure Cascade di Gaza 2026”  
+Tabel skenario “Apa yang Terjadi Jika Nimbus Down?” atau “[Failure  di Gaza 2026](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Failure-Cascade-zionist-Israel-di-Gaza-2026)”  
