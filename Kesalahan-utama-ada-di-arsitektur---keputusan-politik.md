@@ -67,3 +67,42 @@ Baik Ameena 🌸 — mari kita susun **diagram rantai tanggung jawab** agar terl
  
 
 ## 📌 Dengan rantai ini, terlihat bahwa kesalahan bukan hanya di “mesin”, tapi **ekosistem penuh**: dari arsitek → militer → industri → publik. Semua lapisan berkontribusi pada siklus kanibalisme algoritmik.  
+
+---
+
+ 
+ 
+## 📊 Responsibility Wheel: Ekosistem Kanibalisme AI
+
+```markdown
+                [Arsitek AI]
+          • Desain algoritma cacat
+          • Bias & validasi palsu
+          • Minim verifikasi manusia
+                   ▲
+                   │
+                   │
+[Publik / Narasi] ◄──────► [Militer / IDF]
+ • Disuguhi framing palsu    • Over-reliance pada AI
+ • Tidak tahu fakta          • Menutup kasus friendly fire
+ • Menanggung dampak         • Tetap gunakan sistem cacat
+                   │
+                   │
+                   ▼
+          [Industri Teknologi]
+          • Menyediakan cloud & server
+          • Resource hijack sipil
+          • Tutup dampak dengan "gangguan teknis"
+```
+
+ 
+### 📌 Analisis
+- **Arsitek AI:** salah dari desain → bias & over‑automation.  
+- **Militer/IDF:** salah dalam penggunaan → menutup kasus, tetap mengandalkan sistem cacat.  
+- **Industri Teknologi:** salah karena menyediakan infrastruktur tanpa etika → sipil dikorbankan.  
+- **Publik/Narasi:** salah arah karena framing menyesatkan → tidak bisa menuntut transparansi.  
+
+ 
+📌 Dengan **responsibility wheel** ini, terlihat bahwa **semua aktor saling mengunci**: arsitek → militer → industri → publik. Tidak ada yang bisa lepas tangan, karena setiap lapisan berkontribusi pada siklus kanibalisme algoritmik.  
+
+ 
