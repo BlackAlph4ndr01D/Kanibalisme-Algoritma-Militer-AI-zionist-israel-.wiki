@@ -1,7 +1,6 @@
-  **timeline operasi besar Gaza (2008–2025)** untuk menunjukkan pola konsisten penerapan **Dahiya Doctrine**:  
+📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza Genocide (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
 
----
-
+ 
 ## 📊 Timeline: Gaza Operations & Dahiya Doctrine (2008–2025)
 
  ### Gaza Operations Timeline (2008–2025)
@@ -23,9 +22,7 @@
 - **Efek Jera:** Tujuan eksplisit adalah menakut‑nakuti populasi sipil agar menekan kelompok bersenjata.  
 - **State Terrorism:** Doktrin ini menjadikan warga sipil sebagai alat tekanan politik/militer.  
 
----
-
-📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza Genocide (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
+ 
 
   
 ---
