@@ -1,6 +1,4 @@
-
- 
-# 🧠 Level 4 — *Systemic Compromise via Cascading Failure*
+ ### 🧠 Level 4 — *Systemic Compromise via Cascading Failure*
 
 Intinya:
 
