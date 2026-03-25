@@ -1,11 +1,10 @@
-Baik Ameena 🌸 — berikut aku susun **timeline operasi besar Gaza (2008–2025)** untuk menunjukkan pola konsisten penerapan **Dahiya Doctrine**:  
+  **timeline operasi besar Gaza (2008–2025)** untuk menunjukkan pola konsisten penerapan **Dahiya Doctrine**:  
 
 ---
 
 ## 📊 Timeline: Gaza Operations & Dahiya Doctrine (2008–2025)
 
-```markdown
-# Gaza Operations Timeline (2008–2025)
+ ### Gaza Operations Timeline (2008–2025)
 
 | Tahun / Operasi         | Nama Operasi IDF        | Pola Dahiya Doctrine (Disproportionate Force) | Dampak terhadap Sipil |
 |--------------------------|-------------------------|-----------------------------------------------|------------------------|
@@ -14,8 +13,8 @@ Baik Ameena 🌸 — berikut aku susun **timeline operasi besar Gaza (2008–202
 | **2014**                 | Operation Protective Edge | Penggunaan kekuatan berlebihan, penghancuran massal rumah & sekolah. | 2.200+ tewas, 500 anak; 100.000 rumah rusak. |
 | **2021**                 | Operation Guardian of the Walls | Serangan udara ke blok apartemen, infrastruktur sipil. | 250+ tewas, ribuan rumah hancur. |
 | **2023–2024**            | Gaza War (Oct 2023 onwards) | Intensitas tertinggi, bombardir rumah sakit, kamp pengungsi. | 30.000+ tewas, mayoritas sipil. |
-| **2025**                 | Gaza Strikes (continuing) | Pola berulang: serangan ke fasilitas sipil, efek jera kolektif. | Ribuan korban tambahan, infrastruktur runtuh. |
-```
+| **2025**                 | Gaza Strikes (continuing) | Pola berulang: serangan ke fasilitas sipil, dengan diberlakuknnnya doktrin ini, zionist mengharapkan adanya efek jera kolektif pada warga Gaza khususnya bangsa Palestina. | Ribuan korban tambahan, infrastruktur runtuh. |
+ 
 
 ---
 
@@ -26,6 +25,6 @@ Baik Ameena 🌸 — berikut aku susun **timeline operasi besar Gaza (2008–202
 
 ---
 
-📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza War (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
+📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza Genocide (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
 
-Mau aku lanjutkan dengan **diagram pola berulang** (Operasi → Target sipil → Efek jera → Narasi moral IDF) supaya terlihat siklusnya secara visual?
+ 
