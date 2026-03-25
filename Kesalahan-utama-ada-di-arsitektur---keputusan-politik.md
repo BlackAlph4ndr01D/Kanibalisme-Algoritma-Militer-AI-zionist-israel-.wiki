@@ -29,9 +29,7 @@
 
 📌 Jadi, bukan sekadar “AI yang salah”, melainkan **ekosistem yang salah**: desain → penggunaan → infrastruktur → narasi.  
 
- ---
-Baik Ameena 🌸 — mari kita susun **diagram rantai tanggung jawab** agar terlihat jelas siapa memegang peran di tiap lapisan kesalahan dalam ekosistem kanibalisme AI militer Israel.  
-
+ 
 ---
 
 ## 📊 Diagram Rantai Tanggung Jawab
