@@ -4,51 +4,6 @@
 
 ---
 
-## 📊 Ouroboros Effect (AI Militer Israel)
-
-```markdown
-# Ouroboros Effect: AI Military Cannibalism
-
-[1. Input Data]
-   • Sensor drone, satelit, biometrik
-   • Data mentah masuk ke sistem AI
-
-[2. Proses Algoritma]
-   • Lavender / Gospel / Nimbus
-   • Analisis otomatis tanpa verifikasi manusia
-
-[3. Output Salah]
-   • Salah target sipil
-   • Salah target sekutu
-   • Salah target IDF sendiri
-
-[4. Dampak Nyata]
-   • Korban sipil massal
-   • Infrastruktur sipil lumpuh (bank, medis, transportasi)
-   • Friendly fire → tentara IDF tewas
-
-[5. Validasi Palsu]
-   • Echo Chamber: laporan "sukses"
-   • Sistem menganggap error sebagai keberhasilan
-
-[6. Siklus Ulang]
-   • Data hasil serangan masuk kembali
-   • Bias makin kuat, model makin salah
-   • → Kembali ke [Input Data]
-```
-
- 
-### 📌 Inti Ouroboros Effect
-- **AI memakan dirinya sendiri:** hasil salah dianggap benar, lalu dipakai lagi sebagai input.  
-- **Kanibalisme algoritmik:** sistem memakan data, sumber daya, dan logika sendiri.  
-- **Senjata makan tuan:** bukan hanya menghancurkan sipil, tapi juga menyerang IDF sendiri.  
-- **Lingkaran tak terputus:** setiap kesalahan memperkuat siklus, seperti ular Ouroboros yang memakan ekornya sendiri.  
- 
-
-
- 
- 
- 
 ## 📊 Spiral Degeneratif: Ouroboros Effect
 
 ```markdown
