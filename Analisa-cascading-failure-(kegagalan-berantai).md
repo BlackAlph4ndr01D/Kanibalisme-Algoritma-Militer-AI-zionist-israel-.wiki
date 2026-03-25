@@ -135,4 +135,10 @@ Noise ↑ → Prioritisasi salah
 > **Sistem AI skala besar yang tertutup + bertekanan tinggi + data berisik**
 > cenderung mengalami **loop negatif yang mengikis kualitas keputusan dari dalam**.
 
- 
+***(bahasa awam)***
+  
+-  "[[Ouroboros Effect]]", itu artinya: IYA, MEREKA MAKAN DIRI SENDIRI.
+
+- "[[Confidence-Accuracy Gap]]", itu artinya: IYA, MEREKA LAGI NIPU DIRI SENDIRI.
+
+- "[[Systemic Compromise]]", itu artinya: IYA, SISTEM MEREKA LAGI SEKARAT.
