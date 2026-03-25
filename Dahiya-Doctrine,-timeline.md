@@ -27,4 +27,43 @@
 
 📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza Genocide (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
 
+  
+---
+
+## 📊 Diagram Pola Berulang: Dahiya Doctrine
+
+```markdown
+# Cycle of Dahiya Doctrine in Gaza Operations
+
+[Operasi Militer IDF]
+   ↓
+Target Sipil
+   - Rumah, sekolah, rumah sakit, listrik, air
+   - Infrastruktur non-militer dihancurkan
+
+   ↓
+Efek Jera
+   - Populasi sipil dipaksa hidup dalam ketakutan
+   - Tekanan kolektif agar masyarakat menekan kelompok bersenjata
+
+   ↓
+Narasi Moral IDF
+   - Klaim: "Tentara paling moral di dunia"
+   - Propaganda: "Precision strikes", "self-defense"
+   - Menutupi pola penghancuran massal sipil
+
+   ↓
+[Operasi Berikutnya]
+   - Siklus berulang di setiap perang Gaza (2008, 2012, 2014, 2021, 2023–2025)
+```
+
+---
+
+### 📌 Inti Siklus
+- **Operasi → Target Sipil:** Infrastruktur sipil dihancurkan secara sistematis.  
+- **Efek Jera:** Tujuan eksplisit adalah menakut‑nakuti populasi sipil.  
+- **Narasi Moral:** IDF mengklaim moralitas tinggi untuk menutupi strategi teror negara.  
+- **Berulang:** Pola ini konsisten dari Cast Lead (2008) hingga Gaza War (2023–2025).  
+
+---
  
