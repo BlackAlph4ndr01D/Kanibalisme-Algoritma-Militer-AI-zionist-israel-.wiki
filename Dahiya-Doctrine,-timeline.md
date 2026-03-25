@@ -1,9 +1,9 @@
 📌 Dengan timeline ini terlihat jelas: dari **Cast Lead (2008)** hingga **Gaza Genocide (2023–2025)**, pola Dahiya Doctrine diterapkan berulang kali. Klaim “tentara paling moral” runtuh di hadapan bukti konsistensi strategi penghancuran massal sipil.  
 
  
-## 📊 Timeline: Gaza Operations & Dahiya Doctrine (2008–2025)
+## 📊 Timeline: Gaza Genocide Operations & Dahiya Doctrine (2008–2025)
 
- ### Gaza Operations Timeline (2008–2025)
+ ### Gaza Genocide Operations Timeline (2008–2025)
 
 | Tahun / Operasi         | Nama Operasi IDF        | Pola Dahiya Doctrine (Disproportionate Force) | Dampak terhadap Sipil |
 |--------------------------|-------------------------|-----------------------------------------------|------------------------|
@@ -11,8 +11,8 @@
 | **2012**                 | Operation Pillar of Defense | Serangan udara intensif, target komunikasi & fasilitas sipil. | 160+ tewas, banyak korban sipil. |
 | **2014**                 | Operation Protective Edge | Penggunaan kekuatan berlebihan, penghancuran massal rumah & sekolah. | 2.200+ tewas, 500 anak; 100.000 rumah rusak. |
 | **2021**                 | Operation Guardian of the Walls | Serangan udara ke blok apartemen, infrastruktur sipil. | 250+ tewas, ribuan rumah hancur. |
-| **2023–2024**            | Gaza War (Oct 2023 onwards) | Intensitas tertinggi, bombardir rumah sakit, kamp pengungsi. | 30.000+ tewas, mayoritas sipil. |
-| **2025**                 | Gaza Strikes (continuing) | Pola berulang: serangan ke fasilitas sipil, dengan diberlakuknnnya doktrin ini, zionist mengharapkan adanya efek jera kolektif pada warga Gaza khususnya bangsa Palestina. | Ribuan korban tambahan, infrastruktur runtuh. |
+| **2023–2024**            | Gaza Genocide (Oct 2023 onwards) | Intensitas tertinggi, bombardir rumah sakit, kamp pengungsi. | 30.000+ tewas, mayoritas sipil. |
+| **2025**                 | Gaza Genocide (continuing) | Pola berulang: serangan ke fasilitas sipil, dengan diberlakuknnnya doktrin ini, zionist mengharapkan adanya efek jera kolektif pada warga Gaza khususnya bangsa Palestina. | Ribuan korban tambahan, infrastruktur runtuh. |
  
 
 ---
@@ -30,7 +30,7 @@
 ## 📊 Diagram Pola Berulang: Dahiya Doctrine
 
 ```markdown
-# Cycle of Dahiya Doctrine in Gaza Operations
+# Cycle of Dahiya Doctrine in Gaza Genocide Operations
 
 [Operasi Militer IDF]
    ↓
@@ -51,7 +51,7 @@ Narasi Moral IDF
 
    ↓
 [Operasi Berikutnya]
-   - Siklus berulang di setiap perang Gaza (2008, 2012, 2014, 2021, 2023–2025)
+   - Siklus berulang di setiap agresi militer di Gaza (2008, 2012, 2014, 2021, 2023–2025)
 ```
 
  
@@ -59,10 +59,10 @@ Narasi Moral IDF
 
  
 
-## 📊 Infografis: Gaza Operations & Dahiya Doctrine (2008–2025)
+## 📊 Infografis: Gaza Genocide & Dahiya Doctrine (2008–2025)
 
 ```markdown
-# Infografis Analisis: Gaza Operations & Dahiya Doctrine
+# Infografis Analisis: Gaza Genocide & Dahiya Doctrine
 
 ──────────────────────────────
 📅 Timeline Kronologi (2008–2025)
@@ -83,7 +83,7 @@ Narasi Moral IDF
    - Target: Blok apartemen
    - Dampak: 250+ tewas
 
-2023–2025 → Gaza War
+2023–2025 → Gaza Genocide
    - Target: Rumah sakit, kamp pengungsi
    - Dampak: 30.000+ tewas, mayoritas sipil
 
@@ -103,7 +103,7 @@ Narasi Moral IDF
    - Propaganda: "Precision strikes"
    ↓
 [Operasi Berikutnya]
-   - Siklus berulang di setiap perang Gaza
+   - Siklus berulang di setiap agresi militer di Gaza
 ```
 
 ---
