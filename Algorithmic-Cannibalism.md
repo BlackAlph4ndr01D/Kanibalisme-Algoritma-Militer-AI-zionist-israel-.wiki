@@ -39,7 +39,7 @@
 - Inti masalah: AI dipakai sebagai mesin legitimasi, bukan alat bantu manusia.
 
 ---
-## 📊 Ouroboros Effect (AI Militer Israel)
+##  [[Ouroboros Effect]] 
 
 ```markdown
 # Ouroboros Effect: AI Military Cannibalism
