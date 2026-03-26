@@ -74,3 +74,54 @@
 
  
 📌 Dengan diagram ini, terlihat bahwa **Cloud Civil War** bukan sekadar masalah teknis, tapi **kanibalisme digital**: militer memakan jatah sipil, cloud provider menutupinya, dan publik jadi korban.  
+
+ Flowchart Detail: Cloud Civil War (Project Nimbus)
+
+
+
+```markdown
+
+[Sensor Drone & Satelit]
+
+   • Data video 4K real-time
+
+   • Volume masif, penuh noise
+
+        ↓
+
+[Masuk ke Nimbus Cloud (Google/Amazon)]
+
+   • Partisi militer + sipil
+
+   • Militer paksa masuk ke resource publik
+
+        ↓
+
+[Serangan Bandwidth Militer]
+
+   • Real-time surveillance haus komputasi
+
+   • Bandwidth sipil tersedot habis
+
+        ↓
+
+[Silent Crash Sistem Sipil]
+
+   • Rumah sakit lumpuh
+
+   • Bank & transportasi gagal operasi
+
+   • Database kependudukan tidak bisa diakses
+
+        ↓
+
+[Framing Narasi Resmi]
+
+   • Disebut "Gangguan Teknis"
+
+   • Atau dialihkan ke "Serangan Siber Iran"
+
+   • Publik tidak tahu bahwa AI militer sedang mencekik sistem sipil
+
+```
+
