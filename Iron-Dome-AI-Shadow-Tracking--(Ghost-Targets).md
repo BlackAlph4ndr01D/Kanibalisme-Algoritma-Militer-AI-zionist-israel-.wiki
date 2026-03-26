@@ -5,3 +5,5 @@
 Dampaknya: Pemborosan amunisi secara masif dan "kebutaan" sistem saat serangan asli benar-benar datang karena sistem sedang sibuk memproses ghost targets.
 
 Audit Point: AI mengalami "halusinasi kinetik" akibat beban data yang ekstrem.
+
+# [[Iron Dome vs Iran]]
