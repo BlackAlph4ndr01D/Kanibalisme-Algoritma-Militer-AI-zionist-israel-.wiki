@@ -8,7 +8,7 @@
 - AI-nya nggak kenal ampun, bahkan ke penciptanya sendiri. 
 - Mereka nyebut itu "Kabut Perang", padahal itu Kecacatan Logika Algoritma yang udah nggak terkendali.
 
-Ameena 🌸, istilah **Identification Friendly Fire Failure (IFF)** dan **“Fragging Algorithm”** merujuk pada fenomena di mana sistem AI militer gagal membedakan antara kawan dan lawan, sehingga berujung pada *friendly fire* — serangan terhadap pasukan sendiri.  
+  **Identification Friendly Fire Failure (IFF)** dan **“Fragging Algorithm”** merujuk pada fenomena di mana sistem AI militer gagal membedakan antara kawan dan lawan, sehingga berujung pada *friendly fire* — serangan terhadap pasukan sendiri.  
 
 ---
 
