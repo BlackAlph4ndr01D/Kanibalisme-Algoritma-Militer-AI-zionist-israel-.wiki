@@ -157,6 +157,6 @@ Sistem seperti ini tidak “otomatis jadi kanibal”,tapi secara arsitektural re
  
 
  
-<img width="1408" height="768" alt="Gemini_Generated_Image_w3s56gw3s56gw3s5" src="https://github.com/user-attachments/assets/03a190cb-ef5a-4f6d-8ba2-709f8a82f874" style="max-width:100%; height:auto;" />
+<img style="max-width:100%; height:auto;" alt="Gemini_Generated_Image_w3s56gw3s56gw3s5" src="https://github.com/user-attachments/assets/03a190cb-ef5a-4f6d-8ba2-709f8a82f874"  />
 
  
