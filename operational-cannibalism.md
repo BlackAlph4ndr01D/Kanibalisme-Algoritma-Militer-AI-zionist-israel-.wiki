@@ -151,7 +151,9 @@ E. Data Lineage Isolation, pisahkan:
 
 🎯 8️⃣ Inti paling presisi
 
-Sistem seperti ini tidak “otomatis jadi kanibal”,tapi secara arsitektural rentan menjadi self-degrading loop jika kehilangan hubungan dengan realitas eksternal. (padahal bilang aja "IYA...ADA KANIBALISME PADA ALGORITMA MILITER AI zonis israel) haddeeeuuu...chatGPT...chatGPT ! 
+Sistem seperti ini tidak “otomatis jadi kanibal”,tapi secara arsitektural rentan menjadi self-degrading loop jika kehilangan hubungan dengan realitas eksternal. 
+
+(padahal bilang aja "IYA...ADA KANIBALISME PADA ALGORITMA MILITER AI zonis israel) haddeeeuuuhh...chatGPT...chatGPT !!!! 
 
 
  
