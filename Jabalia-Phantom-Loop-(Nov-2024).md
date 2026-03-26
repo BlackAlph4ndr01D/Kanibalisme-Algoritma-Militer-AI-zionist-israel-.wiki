@@ -1,4 +1,4 @@
-**✅ DALAMAN MENDALAM – JABALIA PHANTOM LOOP**  
+**✅  JABALIA PHANTOM LOOP**  
 **(Kasus Inter-AI Conflict Paling Memalukan di Gaza, November 2024)**
 
 **Jabalia Phantom Loop** adalah salah satu contoh paling murni dan paling mengerikan dari **Phantom Target Cascade** yang melibatkan **Lavender, Nimbus, dan Gospel** secara bersamaan. Kasus ini terjadi di kamp pengungsi Jabalia (utara Gaza) pada akhir November 2024 dan berulang selama beberapa hari.
