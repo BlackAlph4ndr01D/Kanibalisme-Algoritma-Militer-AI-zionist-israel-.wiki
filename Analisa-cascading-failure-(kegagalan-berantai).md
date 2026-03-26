@@ -137,8 +137,53 @@ Noise ↑ → Prioritisasi salah
 
 ***(bahasa awam)***
   
--  "[[Ouroboros Effect]]", itu artinya: IYA, MEREKA MAKAN DIRI SENDIRI.
+# [[Ouroboros Effect]]", itu artinya: IYA, MEREKA MAKAN DIRI SENDIRI.
+## 📊 Spiral Diagram: IFF Algoritmik → Fragging Digital
 
-- "[[Confidence-Accuracy Gap]]", itu artinya: IYA, MEREKA LAGI NIPU DIRI SENDIRI.
+```markdown
+[Putaran 1: Lavender Over-Strike, Akhir 2024]
+   • AI targeting salah identifikasi pasukan IDF
+   • Friendly fire → 4 tewas, puluhan luka
+   • Label resmi: "AI hallucination"
+   → Spiral mulai terbentuk: bias data → salah target
 
-- "[[Systemic Compromise]]", itu artinya: IYA, SISTEM MEREKA LAGI SEKARAT.
+        ↓
+
+[Putaran 2: Ghost Drone Strike, Awal 2025]
+   • Drone swarm kehilangan koordinasi (GPS stale, jamming)
+   • Menyerang posisi IDF sendiri
+   • Label resmi: "Technical malfunction"
+   → Spiral makin dalam: algoritma kehilangan kendali → serangan internal
+
+        ↓
+
+[Putaran 3: Black Hawk AI Avionics, Feb–Mar 2025]
+   • Sistem avionik AI salah identifikasi kendaraan IDF
+   • Kendaraan lapis baja ditembak sendiri
+   • Label resmi: "Miscommunication"
+   → Spiral berlanjut: logika runtuh → aset sendiri jadi korban
+
+        ↓
+
+[Putaran 4: Wolf Pack Checkpoint, Mei–Jun 2025]
+   • Facial recognition salah identifikasi tentara IDF sebagai "wanted Palestinians"
+   • Penangkapan paksa & kekerasan terhadap pasukan sendiri
+   • Label resmi: "Temporary glitch"
+   → Spiral semakin dalam: algoritma biometrik menyerang penggunanya
+```
+
+📌 Dengan spiral ini, terlihat bahwa **IFF algoritmik** bukan sekadar kegagalan teknis, melainkan **spiral degeneratif**: tiap insiden memperdalam lingkaran *friendly fire* dan *fragging digital*.  
+ 
+
+### 📌 Karakter Spiral
+- **Setiap putaran = insiden baru.**  
+- **Semakin dalam spiral, semakin parah dampak:** dari salah target udara → darat → biometrik.  
+- **Ouroboros Effect:** sistem memakan ekornya sendiri, kesalahan dianggap “data sukses,” lalu diulang.  
+- **Fragging Digital:** AI berbalik menyerang penggunanya sendiri, bukan karena niat, tapi karena bias dan overload.  
+
+---
+
+
+### "[[Confidence-Accuracy Gap]]", itu artinya: IYA, MEREKA LAGI NIPU DIRI SENDIRI.
+
+### "[[Systemic Compromise]]", itu artinya: IYA, SISTEM MEREKA LAGI SEKARAT.
