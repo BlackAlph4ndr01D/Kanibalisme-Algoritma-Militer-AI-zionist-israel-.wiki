@@ -1,4 +1,4 @@
-**✅ DALAMAN MENDALAM – KHAN YOUNIS PHANTOM FAMILY STRIKE**  
+**✅  KHAN YOUNIS PHANTOM FAMILY STRIKE**  
 **(Kasus Phantom Target Cascade Paling Kejam di Selatan Gaza, 2025)**
 
 **Khan Younis Phantom Family Strike** adalah salah satu contoh paling mengerikan dan paling disembunyikan dari **Phantom Target Cascade**. Kasus ini terjadi di Khan Younis (selatan Gaza) sepanjang 2025 dan melibatkan **Lavender, Nimbus, Gospel, dan Pillar of Fire** secara bersamaan.
