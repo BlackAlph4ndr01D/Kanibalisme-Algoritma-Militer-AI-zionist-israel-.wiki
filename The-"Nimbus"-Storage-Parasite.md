@@ -9,7 +9,7 @@
 - **Cloud Provider → Narasi:** Menutup fakta dengan framing aman demi citra.  
 
 
-### The "Nimbus" Power Struggle (Cloud Civil War)
+### The "Nimbus" Power Struggle ([[Cloud Civil War]])
 - Ini perang antara Militer vs Sipil di dalem server Google/Amazon (Nimbus).
 
 - Internal Leak: Militer Israel butuh daya komputasi raksasa buat Real-Time Surveillance. Mereka "maksa" masuk ke partisi server yang harusnya buat layanan publik (bank, rumah sakit, listrik).
