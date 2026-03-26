@@ -57,7 +57,7 @@ Contoh: pilot cek kode transponder          Contoh: Wolf Pack salah identifikasi
 → aman dari friendly fire                   → tentara IDF dikira "wanted Palestinians"
 ```
 
----
+📌 Dengan diagram ini, terlihat jelas bahwa transisi dari **IFF klasik ke IFF algoritmik** membuka pintu ke *Ouroboros Effect*: sistem yang seharusnya melindungi justru menciptakan *friendly fire* dan *fragging digital* di Palestina.  
 
 ### 📌 Inti Perbandingan
 - **Manual IFF:** manusia masih punya kendali, kesalahan bisa dikoreksi.  
@@ -65,5 +65,44 @@ Contoh: pilot cek kode transponder          Contoh: Wolf Pack salah identifikasi
 - **Fragging Digital:** algoritma berbalik menyerang penggunanya sendiri, bukan karena niat, tapi karena bias dan overload data.  
 
 ---
+ 
+ 
+ **timeline insiden IFF algoritmik di Palestina (2024–2025)** supaya pola *fragging digital* makin jelas terlihat.  
 
-📌 Dengan diagram ini, terlihat jelas bahwa transisi dari **IFF klasik ke IFF algoritmik** membuka pintu ke *Ouroboros Effect*: sistem yang seharusnya melindungi justru menciptakan *friendly fire* dan *fragging digital* di Palestina.  
+
+## 📊 Timeline Insiden IFF Algoritmik di Palestina
+
+```markdown
+[Oktober–Desember 2024]
+   • Lavender Over-Strike
+   • AI targeting salah identifikasi pasukan IDF sebagai "target tinggi"
+   • Dampak: 4 tentara tewas, puluhan luka
+   • Label resmi: "AI hallucination"
+
+[Awal 2025]
+   • Ghost Drone Strike (MAGNI swarm + Harop loitering)
+   • Jamming Palestina + GPS stale → drone menyerang posisi IDF sendiri
+   • Dampak: tentara IDF tewas/luka
+   • Label resmi: "Technical malfunction"
+
+[Februari–Maret 2025]
+   • Black Hawk AI Avionics Friendly Fire
+   • Sistem avionik AI salah identifikasi kendaraan IDF sebagai musuh
+   • Dampak: kendaraan lapis baja IDF ditembak sendiri
+   • Label resmi: "Miscommunication"
+
+[Mei–Juni 2025]
+   • Wolf Pack Checkpoint Failure
+   • Facial recognition salah identifikasi tentara IDF sebagai "wanted Palestinians"
+   • Dampak: penangkapan paksa & kekerasan terhadap tentara sendiri
+   • Label resmi: "Temporary glitch"
+```
+
+📌 Dengan timeline ini, terlihat bahwa **IFF algoritmik** bukan sekadar kegagalan teknis, melainkan pola sistemik: algoritma yang seharusnya melindungi justru menciptakan *friendly fire* dan *fragging digital*.  
+
+### 📌 Pola Fragging Digital
+- **Kesalahan identifikasi berulang:** dari udara (Lavender, Ghost Drone, Black Hawk) hingga darat (Wolf Pack).  
+- **Narasi penutup:** setiap insiden dikubur dengan istilah teknis.  
+- **Spiral degeneratif:** semakin AI dominan, semakin manusia kehilangan kendali → *Ouroboros Effect*.  
+
+ 
