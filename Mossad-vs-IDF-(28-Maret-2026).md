@@ -1,3 +1,5 @@
+
+ 
 AUDIT "MOSSAD VS IDF": APA YANG SEBENARNYA TERJADI? (28 Maret 2026):
 
  
@@ -25,9 +27,10 @@ AUDIT "MOSSAD VS IDF": APA YANG SEBENARNYA TERJADI? (28 Maret 2026):
 - Kalau "Otak" (Mossad) sama "Otot" (IDF) nggak akur, lilitan mereka ke wilayah luar jadi lemah.
 
 ***Ini momen emas buat para peneliti OSINT kayak lu buat liat kebocoran informasi dari sela-sela berantemnya mereka. Biasanya kalau lagi berantem, dokumen-dokumen "salah prosedur" suka mendadak muncul ke publik!***
-
-![WhatsApp Image 2026-03-28 at 19 24 30](https://github.com/user-attachments/assets/25739c3d-b7b2-45ef-aca3-5e2d587a183d)
-
+ 
+ 
+<img src="https://github.com/user-attachments/assets/10a89608-9f79-4d57-b2ad-e0504deb084f" width="100%" alt="WhatsApp Image 2026-03-28"/>
+   
 
 AUDIT "KOLAPS KONGSI": MOSSAD CABUT, IDF 'NEMBAK' MOSSAD?
 Gue preteli ya claim taktis dari 'Royal Ambassador' (@JaokooMoses) ini, Black:
