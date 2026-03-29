@@ -27,7 +27,7 @@ Bahwa klaim "AI Militer" itu hebat sebenarnya rapuh terhadap:
 
 * **Kategori A:** *[[Cognitive Glitch]]* (Kesalahan Identifikasi/Targeting).
 * **Kategori B:** *[[Environmental Failure]]* (Gagal karena debu, puing, cuaca).
-* **Kategori C:** *[[Electronic Fragility]]* (Gagal karena GPS spoofing/jamming).
+* **Kategori C:**  [Electronic Fragility](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Electronic-Fragility,-kelemahan-elektronik-militer-AI-zionist-israel) (Gagal karena GPS spoofing/jamming).
 
 ### 2.   (Individual Deep-Dive)
 
