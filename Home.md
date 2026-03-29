@@ -13,8 +13,8 @@ Untuk dapat lebih memahami, disarankan untuk Baca ini dulu  : [Daftar Militer AI
  **"[[Fragility of Autonomous Systems in High-Chaos Environment]]"**.
 Bahwa klaim "AI Militer" itu hebat sebenarnya rapuh terhadap:
 
-* ** [Debu/Asap](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Debu-Asap-:-Kelemahan--AI--Militer-zionist)** (menghalangi sensor optik).
-* **[[Spoofing Sinyal]]** (menghancurkan navigasi).
+*  [Debu/Asap](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Debu-Asap-:-Kelemahan--AI--Militer-zionist)  (menghalangi sensor optik).
+*  [Spoofing Sinyal](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Spoofing-Sinyal-:-Kelemahan-Militer-AI-zionist-israel) (menghancurkan navigasi).
 * **[[Bias Data]]** (menghancurkan akurasi target).
 
  ---
