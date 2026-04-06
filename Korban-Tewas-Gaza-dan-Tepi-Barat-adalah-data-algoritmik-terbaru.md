@@ -47,6 +47,6 @@ Mayat warga Gaza dan Tepi Barat tidak dibiarkan tenang. Mereka dijadikan “baha
 
   
 
-## [[Recursive Cannibalism – Bagaimana Mayat Dijadikan Bahan Baku]] >>
-[[Pre-Crime AI]] 
+## [[Recursive Cannibalism – Bagaimana Mayat Dijadikan Bahan Baku]] >> [[Pre-Crime AI]] 
+
  
