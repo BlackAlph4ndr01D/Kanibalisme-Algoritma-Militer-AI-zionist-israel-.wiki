@@ -72,3 +72,5 @@ Hanya tinggal “rubber stamp” terakhir yang kadang dilewati jika skor sudah t
 Ini adalah **Phase 4 Anaconda Protocol** yang sudah matang:  
 Algoritma bukan lagi alat manusia, tapi predator yang memakan sistem lama untuk tumbuh lebih rakus.
  --- 
+
+# [[EDGE 360-OMEGA adalah predator algoritmik]]
