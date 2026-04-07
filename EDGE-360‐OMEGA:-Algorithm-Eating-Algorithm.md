@@ -9,7 +9,7 @@
 - Mereka membunuh berdasarkan "Nafsu Makan" algoritma yang lapar validasi. 
 
 ---
-**✅ Analisis “Algorithm Makan Algorithm” (Kanibalisme Sistem) – Update April 2026**
+## **✅ Analisis “Algorithm Makan Algorithm” (Kanibalisme Sistem) [[Algorithm Eating Algorithm]] – Update April 2026**
 
    
 
