@@ -1,4 +1,4 @@
- kegagalan sistem kompleks berkecepatan tinggi. Aku jawab dengan bahasa arsitektural—tanpa metafora berlebihan—supaya tetap presisi & defensible.
+ 
 
 🧠 1️⃣ “Zero-Trust Operational Paradox”
 
