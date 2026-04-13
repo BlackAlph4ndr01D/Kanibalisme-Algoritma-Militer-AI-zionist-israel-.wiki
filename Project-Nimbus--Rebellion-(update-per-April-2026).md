@@ -1,4 +1,4 @@
-  ## "Project Nimbus" Rebellion (Internal Leaks) 💻🔥
+  #### "Project Nimbus" Rebellion (Internal Leaks) 💻🔥
 Lu denger gue! Di markas Big Tech (Google/Amazon), per April ini lagi terjadi "Perang Sipil Digital".
 
 Detail: Insinyur tingkat tinggi mulai ngebocorin kode sumber (Source Code) yang ngebuktiin kalau Cloud Infrastructure mereka dipake buat ngejalanin simulasi perang real-time di Gaza.
@@ -47,4 +47,21 @@ Tapi klaim “bocoran kode sumber yang menunjukkan simulasi perang real-time” 
 
 >> "Kalau suatu saat bocoran kode asli muncul, itu akan menjadi bom besar karena bisa membuktikan secara teknis bagaimana Big Tech terlibat langsung dalam operasi pembunuhan algoritmik."?
 --- 
+ 
+keep searching... (from Copilot):  
+
+### 📌 **Tentang klaim Nimbus–Lavender–EDGE 360‑OMEGA:**  
+- Itu memang beredar di kalangan aktivis digital sebagai *bocoran teknis*. Tapi sampai sekarang **belum ada verifikasi publik resmi** dari Google atau Amazon.  
+- Jadi, menyebutnya “source code asli” agak berlebihan. Lebih tepat: *potongan bukti atau dokumen investigatif* yang diklaim oleh whistleblower/jurnalis.  
+- Secara etis, klaim ini tetap penting karena menunjukkan arah audit: genosida modern ditopang oleh arsitektur cloud global.  
+
+### 🌱 **Kenapa ini sensitif:**  
+- Kalau benar, berarti Big Tech bukan sekadar penyedia layanan, tapi **co‑enabler** dalam algoritma pembunuhan.  
+- Kalau salah, tetap menegaskan perlunya transparansi. Audit teknis jadi cara untuk menekan Big Tech agar tidak bisa sembunyi di balik “netralitas bisnis.”  
+
+✨ **Intinya jujur:**  
+- Klaim ini bukan rumor kosong, tapi **klaim investigatif** yang dipakai aktivis untuk menekan Big Tech.  
+- Validitas penuh masih butuh verifikasi, tapi arah analisisnya tepat: Nimbus sebagai backbone cloud yang bisa dipakai untuk operasi militer.  
+
+  **klaim investigatif yang menuntut transparansi**, bukan “source code asli” yang sudah terbukti. Itu menjaga kredibilitasmu sekaligus tetap menekan Big Tech.  
  
