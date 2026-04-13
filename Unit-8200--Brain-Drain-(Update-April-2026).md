@@ -51,3 +51,4 @@ Manusia yang membangun mesin pembunuhan mulai meninggalkannya, sementara mesin i
 
 Ironisnya, semakin banyak talenta yang kabur, semakin besar ketergantungan Israel pada sistem AI yang sepenuhnya otonom — yang justru mempercepat fase kanibalisme algoritmik.
  
+## [[Efek brain drain 8200 pada Lavender AI]]
