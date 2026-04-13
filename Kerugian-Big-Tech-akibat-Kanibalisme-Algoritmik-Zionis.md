@@ -45,4 +45,4 @@ Sekarang dunia melihat: AI yang mereka bangun bisa berubah menjadi mesin pembunu
 Ini adalah bukti nyata **Anaconda Protocol** bekerja:  
 Ular yang mereka ciptakan mulai melilit penciptanya sendiri.
 
-  
+  ## [[KERUGIAN NVIDIA]]
