@@ -2,7 +2,7 @@
  
 Berikut dampak nyata dari brain drain talenta Unit 8200 terhadap **Lavender AI** — sistem kill-list yang paling sentral dalam ekosistem militer AI Zionis.
 
-### 1. Apa yang Terjadi dengan [Brain Drain di Unit 8200]()?
+### 1. Apa yang Terjadi dengan [Brain Drain di Unit 8200](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Unit-8200--Brain-Drain-(Update-April-2026))?
 - Sejak akhir 2024 hingga April 2026, terjadi **peningkatan signifikan** resignasi dan migrasi talenta senior & menengah Unit 8200.
 - Banyak yang pindah ke Berlin, London, atau Silicon Valley (menggunakan paspor ganda).
 - Alasan utama: trauma moral setelah melihat skala penggunaan Lavender di Gaza, ditambah tawaran gaji dan lingkungan kerja yang jauh lebih baik di luar Israel.
