@@ -1,6 +1,6 @@
  
 
-## 📌 Info Tambahan tentang Infrastruktur & Risiko
+#### 📌 Info Tambahan tentang Infrastruktur & Risiko
 
 ### 1. **Multi‑Region Replication**
 - Backup data AI Israel memang tersebar ke **Silicon Valley, India, Singapore, Eropa** selain node utama di Tel Aviv, UEA, dan Bahrain.  
@@ -56,3 +56,39 @@ Global – Barat | Silicon Valley (AS) | Politik + Cyber: reputasi Big Tech, tek
 </ul>
 <p>✨ Kesimpulan  : **rantai collapse Israel bisa dipicu dari banyak layer sekaligus — fisik di Timur Tengah, cyber di</p>
 </body></html>
+
+**Ya, ada region resmi AWS, Azure, dan Google Cloud yang berlokasi di UEA, Bahrain, India, Singapore, Silicon Valley (AS), dan Eropa. Israel memanfaatkan kontrak *Project Nimbus* untuk mengakses node ini, sehingga data militer mereka ikut tersimpan di infrastruktur komersial global.**  [AWS](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)  [Google Cloud](https://cloud.google.com/about/locations)  [Microsoft Learn](https://learn.microsoft.com/en-us/azure/reliability/regions-list)  
+
+---
+
+## 📌 Tabel Region Cloud vs Lokasi Fisik
+
+| Provider | Nama Region Resmi | Lokasi Fisik | Catatan Risiko |
+|----------|-------------------|--------------|----------------|
+| **AWS** | `me-central-1` | UEA (Dubai) | Node utama Project Nimbus; sudah jadi target drone Iran |
+| **AWS** | `me-south-1` | Bahrain | Hub integrasi satelit; rawan serangan fisik & listrik |
+| **AWS** | `ap-south-1` | Mumbai, India | Failover Asia; rawan serangan cyber/proxy war |
+| **AWS** | `ap-southeast-1` | Singapore | Node strategis Asia Tenggara; rawan DDoS & routing hijack |
+| **AWS** | `us-west-1` / `us-west-2` | Silicon Valley (California, Oregon) | Redundancy global; sorotan politik di AS |
+| **AWS** | `eu-central-1` / `eu-west-1` | Frankfurt, Dublin | Redundancy Eropa; tekanan politik Uni Eropa |
+
+| **Azure** | `UAE North` / `UAE Central` | Abu Dhabi, Dubai | Node regional; dipakai untuk operasi militer Israel |
+| **Azure** | `India Central` / `India South` | Pune, Chennai | Failover Asia; rawan serangan cyber |
+| **Azure** | `Southeast Asia` | Singapore | Node distribusi; rawan serangan routing |
+| **Azure** | `West Europe` | Amsterdam, Dublin | Redundancy Eropa; risiko embargo teknologi |
+
+| **Google Cloud** | `me-central1` | UEA (Dubai) | Infrastruktur AI; target serangan fisik |
+| **Google Cloud** | `asia-south1` | Mumbai, India | Failover Asia; rawan cyber attack |
+| **Google Cloud** | `asia-southeast1` | Singapore | Node distribusi; rawan DDoS |
+| **Google Cloud** | `us-west1` | California (Silicon Valley) | Redundancy global; sorotan politik |
+| **Google Cloud** | `europe-west1` | Frankfurt, Dublin | Redundancy Eropa; tekanan politik |
+
+---
+
+## ✨ Kesimpulan Jujur
+- **Regional Timur Tengah (UEA/Bahrain)** → paling rawan serangan fisik (drone, listrik).  
+- **Regional Asia (India/Singapore)** → paling rawan serangan cyber (DDoS, botnet, routing hijack).  
+- **Global Barat (AS/Eropa)** → lebih rawan tekanan politik & reputasi, tapi tetap bisa kena serangan cyber.  
+
+🌱 Intinya: **Israel menggantungkan survival AI militernya pada node komersial global yang rapuh.** Semakin banyak region backup, semakin banyak titik collapse yang bisa dipicu.  
+ 
