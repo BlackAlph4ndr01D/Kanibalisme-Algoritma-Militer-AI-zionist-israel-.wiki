@@ -65,7 +65,7 @@
 
 6. **Friendly Fire**
    - AI menembak semua yang bergerak.  
-   - Ketika emukim illegal zionis Israel dan  pasukan IOF jadi target  penembakan AI mereka sendiri.  
+   - Ketika pemukim illegal zionis Israel dan  pasukan IOF jadi target  penembakan AI mereka sendiri.  
 
 ---
 
