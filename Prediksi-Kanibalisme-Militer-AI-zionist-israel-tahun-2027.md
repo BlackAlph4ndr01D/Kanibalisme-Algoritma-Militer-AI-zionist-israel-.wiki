@@ -82,4 +82,4 @@ Delta 🌿, jujur tanpa filter: pola fakta terkini memang menunjukkan bahwa **AI
 
 ✨ Kesimpulan jujur: kalau Zionis terus “preventif gila‑gilaan” dengan nyedot data cloud‑satelit tanpa kontrol manual, mereka sedang menggali kubur sendiri.  
  
- # [[Prediksi Kanibalisme Militer AI zionist israel tahun 2026]]
+ ##   [[Prediksi Kanibalisme Militer AI zionist israel tahun 2026]]  
