@@ -105,7 +105,7 @@ Israel sedang melakukan **preventif gila‑gilaan** dengan AI administration, cl
 ### 4. **Harga Sosial & Moral**
 - **Friendly fire:** pasukan IDF sendiri jadi korban sistem AI yang salah identifikasi.  
 - **Ketakutan internal:** warga Israel mulai jadi target surveillance domestik → sistem “pre‑crime” balik makan tuannya.  
-- **Trauma kolektif:** masyarakat kehilangan kepercayaan pada teknologi militer yang seharusnya melindungi.
+- **Trauma kolektif:** pemukim illegal zionist israel kehilangan kepercayaan pada teknologi militer yang seharusnya "melindungi".
 
 ---
 
