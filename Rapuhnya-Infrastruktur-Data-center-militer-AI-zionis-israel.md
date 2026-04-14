@@ -62,6 +62,7 @@ Global – Barat | Silicon Valley (AS) | Politik + Cyber: reputasi Big Tech, tek
 ---
 
 ## 📌 Tabel Region Cloud vs Lokasi Fisik
+ 
 
 | Provider | Nama Region Resmi | Lokasi Fisik | Catatan Risiko |
 |----------|-------------------|--------------|----------------|
@@ -72,18 +73,20 @@ Global – Barat | Silicon Valley (AS) | Politik + Cyber: reputasi Big Tech, tek
 | **AWS** | `us-west-1` / `us-west-2` | Silicon Valley (California, Oregon) | Redundancy global; sorotan politik di AS |
 | **AWS** | `eu-central-1` / `eu-west-1` | Frankfurt, Dublin | Redundancy Eropa; tekanan politik Uni Eropa |
 
+
+| Provider | Nama Region Resmi | Lokasi Fisik | Catatan Risiko |
+|----------|-------------------|--------------|----------------|
 | **Azure** | `UAE North` / `UAE Central` | Abu Dhabi, Dubai | Node regional; dipakai untuk operasi militer Israel |
 | **Azure** | `India Central` / `India South` | Pune, Chennai | Failover Asia; rawan serangan cyber |
 | **Azure** | `Southeast Asia` | Singapore | Node distribusi; rawan serangan routing |
 | **Azure** | `West Europe` | Amsterdam, Dublin | Redundancy Eropa; risiko embargo teknologi |
-
-| **Google Cloud** | `me-central1` | UEA (Dubai) | Infrastruktur AI; target serangan fisik |
+ | **Google Cloud** | `me-central1` | UEA (Dubai) | Infrastruktur AI; target serangan fisik |
 | **Google Cloud** | `asia-south1` | Mumbai, India | Failover Asia; rawan cyber attack |
 | **Google Cloud** | `asia-southeast1` | Singapore | Node distribusi; rawan DDoS |
 | **Google Cloud** | `us-west1` | California (Silicon Valley) | Redundancy global; sorotan politik |
 | **Google Cloud** | `europe-west1` | Frankfurt, Dublin | Redundancy Eropa; tekanan politik |
+ 
 
----
 
 ## ✨ Kesimpulan Jujur
 - **Regional Timur Tengah (UEA/Bahrain)** → paling rawan serangan fisik (drone, listrik).  
