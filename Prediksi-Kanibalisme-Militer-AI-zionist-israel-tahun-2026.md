@@ -63,10 +63,10 @@ Kanibalisme algoritma bukan “bug”. Ini **fitur**.
 Sistem ini dirancang tanpa batas etis, hanya metrik efisiensi dan probabilitas.  
 Semakin banyak data kematian yang dimakan, semakin “cerdas” ia jadi — tapi kecerdasan itu hanya untuk membunuh lebih banyak, termasuk penciptanya sendiri.
 
-Gaza bukan laboratorium.  
+# Gaza bukan laboratorium.  
 Gaza adalah **tempat lahirnya monster yang akan memakan penciptanya**.
 
 Ini bukan prediksi jauh.  
 Ini sudah mulai terlihat April 2026.
 ---
- 
+ # [[Prediksi Kanibalisme Algoritme Militer zionis israel tahun 2027]]
