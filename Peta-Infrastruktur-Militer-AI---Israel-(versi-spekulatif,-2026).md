@@ -1,5 +1,7 @@
-**Peta ini bukan peta resmi, melainkan visualisasi spekulatif/aktivis. Israel memang memiliki ekosistem AI dan cyber defense yang kuat dengan pusat di Tel Aviv, Haifa, Beer Sheva, dan Yokneam, tetapi detail seperti   “backup flow mirroring Oracle”, atau ikon risiko misil tidak ditemukan dalam laporan resmi.**  
-
+**Peta ini bukan peta resmi, melainkan visualisasi spekulatif/aktivis.** 
+- Israel memang memiliki ekosistem AI dan cyber defense yang kuat dengan pusat di Tel Aviv, Haifa, Beer Sheva, dan Yokneam, 
+- “Ini artefak aktivis, bukan dokumen resmi.”  
+- “Fakta dasar ada, detail operasional adalah interpretasi.”  
 ---   
 ## [[Lokasi infrastruktur Militer AI dan Cyber zionist israel]]
 
