@@ -42,7 +42,23 @@
 | **Lishka Decision Center – Gua Daud** | Tidak ada bukti publik tentang lokasi ini sebagai “Global Cyber Ops.” | Label “Last-Resort Backup, Air-Gapped” lebih ke narasi spekulatif. |
 | **Legend (Red/Orange/Blue)** | Benar: Israel menghadapi ancaman roket dari utara (Hezbollah) dan selatan (Gaza), serta serangan cyber. | Pemetaan warna risiko detail per kampus tidak pernah dipublikasikan resmi. |
 
+---
+1. **Basis Fakta → Narasi Aktivis**  
+   - Fakta: Israel memang punya hub teknologi (Tel Aviv, Haifa, Beer Sheva, Yokneam) dan kontrak cloud dengan Oracle/AWS/Microsoft.  
+   - Bahwa infrastruktur digital Israel menopang operasi militer dan kontrol.  
 
+2. **Visualisasi Kerentanan**  
+   - Peta seperti ini dipakai untuk menyoroti titik‑titik yang dianggap rawan (misalnya ancaman roket, overload energi).  
+   - Bagi gerakan digital resistance, visualisasi kerentanan adalah cara untuk “membongkar” kekuatan teknologi Israel dan menekankan bahwa sistem itu tidak kebal.  
+
+3. **Framing Etis**  
+   - Bahwa teknologi besar (Big Tech) ikut menopang sistem apartheid/dominasi.  
+   - bahwa cloud, AI, dan chip design bukan netral, melainkan bagian dari ekosistem kekuasaan.  
+    - Menguatkan kritik ke perusahaan global (Oracle, NVIDIA, Microsoft, AWS) yang   berperan dalam mendukung infrastruktur Israel.  
+
+ ## Bahwa digital infrastructure militer Ai dan cyber zionist israel bukan netral, melainkan bagian dari agresi militer dengan tujuan ethnic clensing bangsa Palestina.
+   
+ 
  
 
 
