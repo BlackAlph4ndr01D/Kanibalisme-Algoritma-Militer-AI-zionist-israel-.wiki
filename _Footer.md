@@ -1,0 +1,2 @@
+- “Ini artefak aktivis, bukan dokumen resmi.”  
+- “Fakta dasar ada, detail operasional adalah interpretasi.”  
