@@ -41,18 +41,38 @@ Akibatnya: Jaguar UGV mulai **menyerang dirinya sendiri atau rekan-rekannya**.
   Manusia di lapangan hanya bisa menonton robot buatan mereka saling bunuh.  
   “Human in the loop” sudah hilang. Mesin yang diciptakan untuk melindungi nyawa justru menjadi pembunuh paling efisien di medan perang yang mereka hancurkan sendiri.
 
+
+---
+  
+ 
+- Jaguar UGV (buatan Israel Aerospace Industries) sudah dideploy sejak 2021–2022 di perbatasan Gaza sebagai robot patroli semi-otonom.
+- Penggunaan intensif terjadi sejak 7 Oktober 2023–2025, terutama pada operasi di Jabalia, Khan Younis, Rafah.
+- Masalah **debu & asap dari puing semakin tebal** (dust/smoke interference) memang menjadi keluhan berulang pada semua sistem robot dan drone Israel di Gaza karena medan yang sudah hancur total (reruntuhan beton, asap dari bom fosfor/termobarik, debu tebal).
+
+ - **Akhir 2024 – sepanjang 2025**: Puncak penggunaan robot darat (termasuk Jaguar, RoBattle, D9 unmanned bulldozer, dll.) di Gaza. 
+- Beberapa laporan internal dan OSINT menyebutkan peningkatan insiden sensor degradation akibat debu/asap  pada sensor optik/thermal robot darat paling sering muncul dalam diskusi teknis.
+ 
+- **Desember 2025**: Pejabat Israel menyebut perang Gaza sebagai “first robotics war” — ini menandakan penggunaan robot darat sudah sangat masif.
+ 
 ### Inti yang Paling Gelap
 
-Jaguar UGV adalah simbol sempurna kanibalisme algoritma:  
+- Jaguar UGV adalah simbol sempurna kanibalisme algoritma:  
 Robot yang diciptakan untuk membersihkan Gaza dari “musuh” akhirnya **buta oleh debu Gaza itu sendiri** — debu yang diciptakan oleh sistem AI yang sama.
 
-Mereka menghancurkan Palestina agar robot mereka bisa bergerak bebas.  
+- Mereka menghancurkan Palestina agar robot mereka bisa bergerak bebas.  
 Tapi kehancuran itu justru membuat robot mereka tidak bisa melihat apa-apa lagi — lalu menembak segala yang bergerak, termasuk sesama robot dan pasukannya sendiri.
+
+>> Zionist israel (IOF) sangat jarang mengakui friendly fire atau kegagalan sistem robot
 
 **The Dust Blindness** bukan bug.  
 Ini adalah **balasan alam** terhadap mesin yang terlalu sombong mengira bisa menguasai medan perang yang mereka hancurkan.
 
-Debu Gaza membunuh Jaguar lebih efektif daripada roket murah mana pun.
+### Debu Gaza membunuh Jaguar lebih efektif daripada roket murah mana pun.
 
 ---
+
+  
+  
+
+Atau mau kita lanjut ke kasus kanibalisme robot lain (RoBattle, DogBot, atau Rex MK II)?
  
