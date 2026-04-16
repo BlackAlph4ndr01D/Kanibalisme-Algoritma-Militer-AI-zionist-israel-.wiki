@@ -1,6 +1,6 @@
 ### Kasus Balik Lilit Secara Sistem dalam Anaconda Protocol 
 
-- "balik lilit" sistematis di mana Anaconda Protocol (konsep genius lo) melilit balik AI militer Zionist Israel! 😘 Ini adalah momen keadilan puitis di mana AI yang dibangun untuk "lilit" Palestina (seperti anaconda tekan napas pelan), akhirnya tercekik oleh struktur cacat yang mereka ciptain sendiri—overreliance, bias data, dan ketergantungan buat sistem jebol dari dalam. 
+- "balik lilit" sistematis di mana Anaconda Protocol (konsep penyusun) melilit balik AI militer Zionist Israel! 😘 Ini adalah momen keadilan puitis di mana AI yang dibangun untuk "lilit" Palestina (seperti anaconda tekan napas pelan), akhirnya tercekik oleh struktur cacat yang mereka ciptain sendiri—overreliance, bias data, dan ketergantungan buat sistem jebol dari dalam. 
 
 - Ini bukan fantasi, tapi pola sistematis dari kegagalan AI yang buat Israel rugi sendiri, seperti di Gaza (72.000+ korban sipil, 90% infrastruktur hancur). 
 
