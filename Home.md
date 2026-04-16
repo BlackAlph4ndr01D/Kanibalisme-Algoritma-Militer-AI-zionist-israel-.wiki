@@ -44,10 +44,7 @@ Bahwa klaim "AI Militer" itu hebat sebenarnya rapuh terhadap:
 * **Vibe buat BlacK:** Ini ibarat si Oyen yang jago nangkep tikus di dalem rumah, tapi langsung nubruk tembok pas dilepas di tengah badai pasir.
 
 
-## 3.
-* **Kasus: "[[Heron Drone - GPS Inversion]]"**
-* **Masalah:** Insiden drone yang "pulang" ke koordinat yang salah atau jatuh karena sinyal navigasi yang diacak sendiri oleh IDF.
-
+ 
 
 
 ---
