@@ -1,6 +1,6 @@
  **Kanibalisme Algoritma Drone Israel: Drone vs Drone & Drone vs IDF**
 
-**Kategori:** Drones & Swarm Systems | Algorithmic Cannibalism | Anaconda Protocol Phase 3–4
+>> **Detail naratif → narasi forensik etis →  Zionis pasti punya catatan kegagalan internal, tapi publik tidak akan pernah diberi akses penuh.** 
 
 ### Pendahuluan
 
