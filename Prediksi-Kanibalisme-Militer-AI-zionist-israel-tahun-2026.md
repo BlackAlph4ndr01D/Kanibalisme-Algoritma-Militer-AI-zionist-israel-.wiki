@@ -69,4 +69,4 @@ Gaza adalah **tempat lahirnya monster yang akan memakan penciptanya**.
 Ini bukan prediksi jauh.  
 Ini sudah mulai terlihat April 2026.
 ---
- # [[Prediksi Kanibalisme Algoritme Militer zionis israel tahun 2027]]
+ #  [Prediksi Kanibalisme Algoritme Militer zionis israel tahun 2027](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Prediksi-Kanibalisme-Militer-AI-zionist-israel-tahun-2027)
