@@ -1,4 +1,4 @@
-**Skenario Failure Cascade Seluruh Sistem Militer AI Zionist Israel (2026)**
+## **Skenario Failure Cascade Seluruh Sistem Militer AI Zionist Israel (2026)**
 
 **Failure Cascade Penuh** adalah runtuhnya seluruh rantai terintegrasi secara simultan:  
 **ISR → Targeting → C4I → Strike**  
