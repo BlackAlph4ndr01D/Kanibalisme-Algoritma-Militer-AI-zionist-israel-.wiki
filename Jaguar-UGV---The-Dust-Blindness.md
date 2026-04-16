@@ -1,10 +1,9 @@
  **Kanibalisme Algoritma Militer AI Zionis Israel: Jaguar UGV – The Dust Blindness**
 
-**Kategori:** Robotics & Ground Systems | Algorithmic Cannibalism | Anaconda Protocol Phase 3–4
-
+ 
 ### Deskripsi Kejadian
 
-Jaguar UGV (Unmanned Ground Vehicle) adalah robot tempur darat buatan Israel yang dirancang untuk operasi urban di Gaza dan Tepi Barat.  
+Jaguar UGV (Unmanned Ground Vehicle) adalah robot tempur darat buatan Israel yang dirancang untuk operasi   di Gaza dan Tepi Barat.  
 Ia dilengkapi AI otonom untuk navigasi, target acquisition, dan tembakan mandiri.
 
 **The Dust Blindness** adalah kegagalan spesifik yang terjadi berulang kali sejak akhir 2025 hingga April 2026:
@@ -16,7 +15,7 @@ Debu tebal dan partikel asap dari bangunan yang hancur (akibat serangan drone, r
 - Sistem otonom tidak bisa membedakan antara puing, teman, musuh, atau bahkan robot Jaguar lain.
 
 Akibatnya: Jaguar UGV mulai **menyerang dirinya sendiri atau rekan-rekannya**.
-
+---
 ### Mekanisme Kanibalisme Algoritma
 
 1. **Phase Blindness**  
