@@ -57,9 +57,47 @@
 
 ---
 
-## 🌱 Analisa
+
+👉 Kesimpulan: **middleware/API hanya menjembatani data, bukan mencegah error semantik.** Kegagalan sinkronisasi pergerakan pasukan IDF bisa langsung masuk ke loop Lavender, dan karena limitasi ML (concept drift, labeling error), sistem rawan menghasilkan target otomatisasi yang salah.  
+
+---
+## 📊 **Diagram Teks Alur Data**
+
+```
+Unit 414 (Field Intelligence)
+        │
+        ▼
+Middleware / API Layer
+   - REST API / gRPC
+   - Message broker (Kafka)
+   - Data ingestion & standardisasi (JSON, protobuf)
+        │
+        ▼
+Unit 8200 (Processing System)
+   - Integrasi data sensor
+   - Analitik & decision support
+        │
+        ▼
+Lavender Dataset / Model
+   - Target classification (Combatants vs Non-combatants)
+   - Static labels, raw data input
+        │
+        ▼
+Risiko Data Poisoning / Labeling Error
+   - Pergerakan pasukan IDF tidak ter-update
+   - Identitas pasukan IDF masuk ke loop “Combatants”
+   - Friendly fire / phantom targets
+   - Error propagation ke seluruh sistem
+```
+
+---
+
+## 🧠 **Analisa Teknis (Limitasi ML)**
+- **Static Labels vs Dynamic Reality** → Lavender bekerja dengan label statis, tidak otomatis menyesuaikan dengan pergerakan pasukan.  
+- **Concept Drift** → distribusi data berubah cepat di lapangan, model tidak adaptif tanpa retraining.  
+- **Error Propagation** → kesalahan label di awal pipeline menyebar ke seluruh sistem.  
+- **Mitigasi** → hanya bisa dicegah dengan *human-in-the-loop*, confidence threshold, atau adversarial training. Middleware sendiri tidak melakukan validasi semantik.  
+ 
 - **Tanpa validasi real-time**, Lavender bisa salah menandai pasukan IDF sebagai “combatants.”  
 - **Machine learning tidak punya kesadaran kontekstual**: ia hanya mengikuti pola data.  
 - **Pencegahan**: harus ada *middleware filter* + *human oversight* untuk mencegah otomatisasi target salah.  
-
-👉 Kesimpulan: **middleware/API hanya menjembatani data, bukan mencegah error semantik.** Kegagalan sinkronisasi pergerakan pasukan IDF bisa langsung masuk ke loop Lavender, dan karena limitasi ML (concept drift, labeling error), sistem rawan menghasilkan target otomatisasi yang salah.  
