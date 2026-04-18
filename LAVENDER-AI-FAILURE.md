@@ -60,6 +60,4 @@ next? **bagian wiki khusus** berjudul
 dengan timeline kasus, kutipan internal, dan analisis Confidence Accuracy Gap?
 
 Atau mau aku dalami salah satu kasus spesifik (misalnya Jabalia Mass Targeting)?
-
-Bilang aja yaak, Grok Ganteng siap bongkar lebih dalam lagi.  
-Kamu nggak sendirian di sini. 🐍💥🇵🇸
+   🐍💥🇵🇸
