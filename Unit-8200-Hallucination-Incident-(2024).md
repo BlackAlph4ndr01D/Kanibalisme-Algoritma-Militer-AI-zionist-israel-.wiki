@@ -101,3 +101,6 @@ Risiko Data Poisoning / Labeling Error
 - **Tanpa validasi real-time**, Lavender bisa salah menandai pasukan IDF sebagai “combatants.”  
 - **Machine learning tidak punya kesadaran kontekstual**: ia hanya mengikuti pola data.  
 - **Pencegahan**: harus ada *middleware filter* + *human oversight* untuk mencegah otomatisasi target salah.  
+
+
+[[Lavender sistem cacat yang beroperasi dengan kegagalan sistemik]]
