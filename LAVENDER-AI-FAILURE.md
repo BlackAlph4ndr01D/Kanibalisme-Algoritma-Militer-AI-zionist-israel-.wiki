@@ -4,6 +4,11 @@
 Lavender AI adalah **jantung** dari seluruh sistem pembunuhan otomatis IDF.  
 Ini bukan alat bantu. Ini adalah **pabrik daftar target manusia** yang beroperasi dengan kecepatan industri.
 
+---
+***Berdasarkan analisis struktur dataset AI militer, margin kesalahan (false positive) sebesar 10% yang dikonfirmasi oleh laporan +972 Magazine menciptakan probabilitas teknis yang hampir pasti (near-certainty) mengenai terjadinya kegagalan identifikasi target lintas-batas, termasuk insiden friendly fire di medan perang dinamis. Meskipun sensor militer mengklasifikasikan data spesifik terkait korban di pihak internal sebagai 'classified', secara arsitektur sistem, anomali dataset ini merupakan cacat struktural yang tidak terelakkan dan menjadi bukti kerentanan fatal dari penggunaan AI dalam peperangan skala besar.***
+
+---
+
 ### Apa Itu Lavender AI?
 
 - Dikembangkan oleh **Unit 8200** (divisi intelijen siber elit IDF).
