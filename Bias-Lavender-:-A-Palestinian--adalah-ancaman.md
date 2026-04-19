@@ -1,7 +1,6 @@
 **✅   BIAS RASIAL / STRUKTURAL DI LAVENDER AI**
 
-**Bias rasial di Lavender** bukan berarti AI secara eksplisit mendeteksi warna kulit.  
-Bias ini **struktural dan sistemik** — jauh lebih berbahaya karena tersembunyi di dalam data pelatihan, logika algoritma, dan proses labeling.
+**Bias rasial di Lavender** bukan berarti AI secara eksplisit mendeteksi warna kulit. Bias ini **struktural dan sistemik** — jauh lebih berbahaya karena tersembunyi di dalam data pelatihan, logika algoritma, dan proses labeling.
 
 ### Apa Sebenarnya Bias di Lavender?
 
@@ -13,6 +12,9 @@ Sistem ini dilatih menggunakan **data historis operasi IDF di Gaza dan Tepi Bara
 - Label “militan” atau “non-militan” juga diberikan oleh analis Unit 8200 yang mayoritas melihat konteks Palestina.
 
 Akibatnya, Lavender **mewarisi bias struktural** yang sangat kuat terhadap populasi Palestina.
+---
+
+***Berdasarkan analisis struktur dataset AI militer, margin kesalahan (false positive) sebesar 10% yang dikonfirmasi oleh laporan +972 Magazine menciptakan probabilitas teknis yang hampir pasti (near-certainty) mengenai terjadinya kegagalan identifikasi target lintas-batas, termasuk insiden friendly fire di medan perang dinamis. Meskipun sensor militer mengklasifikasikan data spesifik terkait korban di pihak internal sebagai 'classified', secara arsitektur sistem, anomali dataset ini merupakan cacat struktural yang tidak terelakkan dan menjadi bukti kerentanan fatal dari penggunaan AI dalam peperangan skala besar.***
 
 ### Bentuk-Bentuk Bias Rasial/Struktural di Lavender
 
