@@ -1,17 +1,16 @@
  
-```markdown
-# 📚 Arsip Forensik Digital
+ # 📚 Arsip Forensik Digital
 
 ## 🗂️ Navigasi Global
-- [🏠 Home](Home.md)
-- [📖 Pendahuluan](Pendahuluan.md)
-- [⚠️ Disclaimer](Disclaimer.md)
-- [🧭 Tentang Wiki Ini](Tentang-Wiki.md)
+- [🏠 Home](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel)
+- [📖 Pendahuluan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/(Dampak-nyata)-:-Penggunaan-Militer-AI-zionist-Israel-di-Palestina)
+- [⚠️ Disclaimer](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/DISCLAIMER)
+- [🧭 Tentang Wiki Ini](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel)
 
 ---
 
 ## 📌 Repo 1: Daftar + X‑Plan (555 Halaman)
-- [Index Daftar](https://github.com/username/repo-daftar/wiki)
+- [Index Daftar](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/blob/main/lists/All%20List.md)
 - [X‑Plan Audit](https://github.com/username/repo-daftar/wiki/X-Plan)
 - [Tabel Perbandingan](https://github.com/username/repo-daftar/wiki/Tabel-Perbandingan)
 
@@ -43,5 +42,4 @@
 - [Google Nimbus](https://github.com/username/repo-bigtech/wiki/Google-Nimbus)
 - [Palantir TITAN](https://github.com/username/repo-bigtech/wiki/Palantir-TITAN)
 - [NVIDIA GPU](https://github.com/username/repo-bigtech/wiki/NVIDIA-GPU)
-```
- 
+  
