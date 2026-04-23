@@ -33,13 +33,13 @@
 ## 🕯️ Repo 4: Memoriam & Narasi Etis
 - [Muted Screams](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/%5BMEMORIAM%5D-The-Muted-Screams-&-The-Digital-Kill%E2%80%90Switch)
 - [Abu Ubaidah](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Abu-Ubaidah)
-- [Nabil Halabiya]( )
+- [Nabil Halabiya](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Nabil-Halabiya-,-the-tribute-for)
 
 ---
 
 ## ⚙️ Repo 5: Teknologi & BigTech
-- [Microsoft Azure]( )
-- [Google Nimbus]( )
-- [Palantir TITAN]( )
-- [NVIDIA GPU]( )
-  
+- [Microsoft Azure](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Microsoft-(Azure-&-Penahanan-Data)) 
+- [Google Nimbus](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Google-(Project-Nimbus))
+- [Palantir TITAN](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Palantir-Titan)
+- [NVIDIA GPU](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/NVIDIA)
+- [Meta](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Meta-(WhatsApp-&-Instagram-sebagai-Sumber-Data))  
