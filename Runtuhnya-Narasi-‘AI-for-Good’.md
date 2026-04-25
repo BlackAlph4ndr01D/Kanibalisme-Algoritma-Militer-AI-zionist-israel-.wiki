@@ -66,4 +66,5 @@ Mereka kehilangan kontrol narasi karena:
 Narasi “AI for Good” sekarang terdengar seperti lelucon getir di telinga banyak orang.
 ---
 
+## [[AI Manusiawi? Gaza Membongkar Ilusi Big Tech]]
  [[NVIDIA #BloodGPUs #NVIDIAGenocideTech]]
