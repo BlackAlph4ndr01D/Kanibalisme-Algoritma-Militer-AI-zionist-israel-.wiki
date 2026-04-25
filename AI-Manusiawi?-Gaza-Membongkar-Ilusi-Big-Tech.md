@@ -74,3 +74,4 @@ Akibatnya, narasi “AI presisi” dan “AI manusiawi” semakin sulit dipertah
 Ya, Big Tech sedang kesulitan menjaga narasi lama mereka.  
 False positive rate 10% + verifikasi 20 detik + jumlah korban sipil yang tinggi membuat klaim “presisi” dan “manusiawi” terdengar semakin tidak meyakinkan.
  
+## [[Dari Netralitas ke Kanibalisme: Big Tech dalam Militer AI Israel]]
