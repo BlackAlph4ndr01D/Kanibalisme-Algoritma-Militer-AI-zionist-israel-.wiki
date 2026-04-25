@@ -34,10 +34,10 @@ Perjalanan Big Tech dari narasi “netralitas” ke tuduhan “komplicit dalam m
 
 Meskipun perusahaan-perusahaan ini masih mempertahankan bahwa mereka hanya menyediakan infrastruktur umum, laporan investigasi semakin menyoroti bagaimana teknologi mereka menjadi bagian integral dari ekosistem AI militer Israel.
 
----
- **Big Tech yang Terlibat (Complicit) dalam Genosida Gaza dan Kekerasan Pencaplokan Tepi Barat**
 
-Berikut adalah perusahaan Big Tech utama yang paling sering disebut dalam laporan kredibel karena keterlibatan mereka dalam mendukung infrastruktur teknologi militer Israel. Saya fokus pada **fakta yang didukung sumber terverifikasi** (laporan investigasi, dokumen bocor, dan pernyataan resmi), bukan spekulasi.
+ **Big Tech yang Terlibat (Complicit) dalam Genosida Gaza dan Kekerasan Pencaplokan Tepi Barat**
+---
+Berikut adalah perusahaan Big Tech utama yang paling sering disebut dalam laporan kredibel karena keterlibatan mereka dalam mendukung infrastruktur teknologi militer Israel. Berdasarkan pada **fakta yang didukung sumber terverifikasi** (laporan investigasi, dokumen bocor, dan pernyataan resmi), bukan spekulasi.
 
 ### Perusahaan Utama dan Peran Mereka
 
