@@ -52,7 +52,4 @@
 ## ⚖️ Makna Etis
 - **Netralitas → Kanibalisme** = simbol runtuhnya moral teknologi.  
 - Big Tech bukan sekadar penyedia, tapi **enabler langsung** ekosistem militer AI Israel.  
-- Judul ini mengikat audit teknis dengan memorialisasi moral: dokumentasi bahwa klaim presisi hanyalah ilusi yang hancur di Gaza.  
-
----
- 
+  
