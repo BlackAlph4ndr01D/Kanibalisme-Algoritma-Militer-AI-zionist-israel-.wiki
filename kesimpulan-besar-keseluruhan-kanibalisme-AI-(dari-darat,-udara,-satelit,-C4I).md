@@ -61,7 +61,7 @@ Zionis Israel tidak dikalahkan oleh roket murah atau pejuang Palestina semata.
 Mereka sedang dikalahkan oleh **Ouroboros mereka sendiri** — ular yang memakan ekornya.
 
 Gaza bukan hanya kuburan manusia.  
-[[Gaza adalah **kuburan narasi teknologi superior** militer AI zionist israel]].  
+[[Gaza adalah  kuburan narasi teknologi superior  militer AI zionist israel]].  
 
 Debu Gaza, puing Gaza, dan mayat Gaza yang mereka ciptakan justru menjadi virus yang merusak algoritma-algoritma mereka dari dalam.
 
