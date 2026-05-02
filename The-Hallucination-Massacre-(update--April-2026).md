@@ -64,3 +64,4 @@ AI tidak lagi melihat dunia nyata. Ia melihat dunia yang ia ciptakan melalui dat
 
 Ini adalah perang di mana mesin membunuh karena **ingatannya** tentang kematian, bukan karena ada musuh yang nyata.
  
+## [[The Hallucination Massacre Part.2]]
