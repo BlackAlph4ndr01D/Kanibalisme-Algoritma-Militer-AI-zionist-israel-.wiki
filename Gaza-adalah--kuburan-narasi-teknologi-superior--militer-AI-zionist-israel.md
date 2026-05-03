@@ -88,4 +88,4 @@ Ini adalah kuburan narasi:
 **“AI kami superior. Masa depan perang adalah milik kami.”**
 
 ---
- 
+ ## [[Tabel Diperbarui: Klaim vs Realitas + Biaya Per Unit]]
