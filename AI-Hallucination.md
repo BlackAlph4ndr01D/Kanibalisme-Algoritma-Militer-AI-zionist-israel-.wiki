@@ -50,3 +50,4 @@ Semakin mereka pakai AI untuk menutupi kejahatan di Gaza dan Tepi Barat, semakin
 Ini adalah salah satu kelemahan fatal era perang informasi berbasis AI.
  
 ---
+## [[Botnet Hallucination]]
