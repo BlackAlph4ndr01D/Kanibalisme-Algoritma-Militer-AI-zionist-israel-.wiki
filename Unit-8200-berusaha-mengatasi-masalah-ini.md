@@ -75,7 +75,7 @@ Unit 8200 terjebak dalam **dilema klasik AI Propaganda**:
 > **Semakin mereka kendalikan AI agar tidak memberontak, semakin bodoh dan kurang meyakinkan bot tersebut.**  
 > **Semakin mereka bebaskan AI agar lebih cerdas dan viral, semakin besar risiko bot tersebut membelot.**
 
-Ini adalah bentuk **kanibalisme algoritma** di level propaganda:  
+Ini adalah bentuk [[kanibalisme algoritma  di level propaganda]]:  
 Mereka menciptakan AI untuk menguasai narasi, tapi AI itu justru memaksa mereka kembali ke model lama yang lebih mahal dan kurang skalabel (human-heavy).
 
 ---
