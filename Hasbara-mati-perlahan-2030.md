@@ -1,8 +1,7 @@
 **✅ Skenario 2030: Masa Depan Hasbara di Era AI**
-
-**Judul Wiki:**  
+ 
 **Proyeksi 2030 – Hasbara di Tengah Kanibalisme Algoritma dan Krisis Narasi**
-
+---
 ### Pendahuluan
 Pada tahun 2030, Hasbara tidak lagi berfungsi sebagai mesin propaganda yang dominan. Ia telah berubah menjadi **sistem yang rapuh, mahal, dan defensif** akibat akumulasi kanibalisme algoritma, erosi kredibilitas, dan pergeseran opini global.
 
