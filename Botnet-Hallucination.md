@@ -48,5 +48,6 @@ Ini salah satu kelemahan fatal Hasbara di era AI.
 
 ---
 
-Next **tabel contoh bot yang balik badan** atau analisis lebih dalam kenapa AI sulit dikendalikan untuk propaganda jangka panjang?
+## [[tabel   bot yang balik badan]] 
+  analisis lebih dalam kenapa [[AI sulit dikendalikan untuk propaganda jangka panjang]]
  
