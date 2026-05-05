@@ -1,8 +1,6 @@
-**✅ Kanibalisme Algoritma di Level Propaganda**
-
-**Judul Wiki:**  
+ 
 **Kanibalisme Algoritma di Level Propaganda – Saat Hasbara Memakan Dirinya Sendiri**
-
+---
 ### Definisi
 **Kanibalisme Algoritma di Level Propaganda** adalah kondisi di mana sistem AI yang diciptakan untuk memperkuat dan melindungi narasi propaganda (Hasbara) justru **saling memakan** narasi tersebut dari dalam, sehingga melemahkan atau menghancurkan kredibilitas propaganda itu sendiri.
 
