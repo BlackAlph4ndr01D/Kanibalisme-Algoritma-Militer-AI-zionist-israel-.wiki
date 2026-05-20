@@ -12,7 +12,7 @@ MF-STAR (Multi-Function Surveillance Track and Attack Radar) adalah radar utama 
 - **Kemampuan**: Melacak ratusan target secara simultan, mendukung C-Dome, Barak-8, dan sistem senjata lainnya.
 - **Integrasi**: Terhubung langsung dengan C4I kapal dan sistem AI (Edge 360-OMEGA, The Architect).
 
-### Kerentanan Utama MF-STAR (No Sugar Coating)
+### Kerentanan Utama MF-STAR  
 
 | Kategori Kerentanan              | Deskripsi Detail                                                                 | Tingkat Bahaya | Dampak Operasional |
 |----------------------------------|----------------------------------------------------------------------------------|----------------|--------------------|
