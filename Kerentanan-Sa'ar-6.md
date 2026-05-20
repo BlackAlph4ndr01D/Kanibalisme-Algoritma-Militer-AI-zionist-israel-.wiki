@@ -49,6 +49,5 @@ Ini adalah kanibalisme algoritmik di level kapal perang: sistem yang seharusnya 
 
 ---
 
-  
+##  [[kerentanan radar MF-Star]]
 
-## [[kerentanan angkatan laut zionist israel]]
