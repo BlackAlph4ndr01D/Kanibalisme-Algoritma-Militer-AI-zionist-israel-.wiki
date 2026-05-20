@@ -41,3 +41,4 @@ Mereka membangun kapal dan sistem AI yang terlalu "pintar" tapi rapuh terhadap r
 
 Ini adalah **kanibalisme algoritmik di lautan**: kapal perang paling modern di Timur Tengah sedang dikalahkan oleh monster AI yang mereka ciptakan sendiri.
  
+## [[kerentanan Armada laut zionist israel]]
