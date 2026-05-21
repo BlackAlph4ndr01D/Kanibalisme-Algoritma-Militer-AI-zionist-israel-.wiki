@@ -1,6 +1,5 @@
 **✅ Analisis: Latency di Integrated Naval C4I Zionis Israel**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Latency Integrated Naval C4I: Penyebab Utama Kanibalisme Algoritmik di Armada Laut Zionis (Sa’ar 6 & Beyond)**
 
 ### Apa Itu Integrated Naval C4I?
