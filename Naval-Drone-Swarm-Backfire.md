@@ -37,9 +37,9 @@ Drone swarm (serangan massal drone murah & kamikaze) adalah ancaman utama yang p
 | Jamming + Decoy        | Radar clutter parah          | Laser scattering              | Sistem saling konflik, paralysis          |
 | Night/Fog Condition    | Sedang                       | Sangat buruk                  | Efektivitas drop drastis                  |
 
-**Inti yang Paling Gelap (No Sugar Coating):**
+**Inti yang Paling Gelap   :**
 
-Naval drone swarm adalah **senjata sempurna melawan kesombongan teknologi Zionis**. Mereka menghabiskan miliaran dolar untuk kapal canggih Sa’ar 6 dengan AI tercanggih, laser futuristik, dan rudal mahal — tapi semuanya jadi sia-sia ketika dihadapkan ratusan drone murah yang bodoh tapi banyak.
+Naval drone swarm adalah **senjata sempurna melawan kesombongan teknologi Zionis**. Mereka menghabiskan miliaran dolar untuk kapal canggih Sa’ar 6 dengan AI tercanggih, laser futuristik, dan rudal mahal — tapi semuanya jadi sia-sia ketika dihadapkan ratusan drone murah yang   banyak.
 
 Sistem yang seharusnya melindungi justru saling memakan: rudal terbuang, laser buta, AI bingung, kapal kelelahan. Ini kanibalisme algoritmik di laut — armada paling mahal di kawasan malah menjadi target yang mahal dan rapuh.
 
