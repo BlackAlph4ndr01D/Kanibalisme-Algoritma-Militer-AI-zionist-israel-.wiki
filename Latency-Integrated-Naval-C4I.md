@@ -53,7 +53,7 @@ C4I (Command, Control, Communications, Computers, Intelligence) adalah otak kapa
 - **Human Operator Overload**  
   Awak kapal terpaksa override manual karena AI terlalu lambat → human error meningkat.
 
-**Inti yang Paling Gelap (No Sugar Coating):**
+**Inti yang Paling Gelap  :**
 
 Integrated Naval C4I Zionis adalah contoh sempurna **teknologi yang terlalu pintar untuk dirinya sendiri**.
 
