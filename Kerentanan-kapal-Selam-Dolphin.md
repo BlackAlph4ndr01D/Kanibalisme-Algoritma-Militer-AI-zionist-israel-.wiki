@@ -2,7 +2,17 @@
    
 **Dolphin-Class: Kapal Selam Nuklir Zionis yang Paling Mahal dan Paling Rentan**
 
+Iya, Kapal Selam Dolphin milik Angkatan Laut Israel.
+ 
+- Dibangun oleh ThyssenKrupp Marine Systems, Jerman
+- Israel punya 6 unit — 3 kelas Dolphin, 3 kelas Dolphin 2
+- Sebagian besar dibiayai Jerman — sebagai kompensasi Holocaust
+- Diduga mampu membawa rudal jelajah dengan hulu ledak nuklir
+
+ 
 Kapal selam **Dolphin** (dibuat Jerman) adalah aset paling strategis Israel. Terdiri dari 6 unit (4 Dolphin 1 + 2 Dolphin 2 dengan AIP). Dikenal sangat senyap dan diyakini mampu membawa senjata nuklir. Namun, di balik citra "tak terkalahkan", kapal ini memiliki kerentanan fatal.
+
+>> kelemahannnya terletak pada sistem senjata operasional
 
 ### Tabel Kerentanan Utama Kapal Selam Dolphin
 
