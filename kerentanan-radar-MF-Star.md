@@ -41,6 +41,8 @@ MF-STAR (Multi-Function Surveillance Track and Attack Radar) adalah radar utama 
 
 MF-STAR adalah simbol sempurna **senjata makan tuan** di angkatan laut Zionis. 
 
+>> MF-STAR  untuk Sa'ar 6 adalah Elta EL/M-2248, buatan Israel
+
 Mereka membangun radar paling canggih untuk melindungi kapal mereka, tapi radar itu sendiri menjadi titik lemah terbesar. Saat dihadapkan pada ancaman asimetris (swarm drone murah + jamming), sistem ini overload, konflik dengan sistem lain, dan akhirnya mengurangi efektivitas seluruh kapal Sa’ar 6.
 
 Semakin mahal dan canggih radar mereka, semakin mudah juga musuh mengeksploitasinya.
