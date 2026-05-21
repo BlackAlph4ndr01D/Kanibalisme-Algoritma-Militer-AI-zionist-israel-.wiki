@@ -13,10 +13,7 @@ Kapal selam **Dolphin** (dibuat Jerman) adalah aset paling strategis Israel. Ter
 
 >> kelemahannnya terletak pada sistem senjata operasional
 
-**✅ Analisis Kelemahan Sistem Senjata Operasional Kapal Selam Dolphin Israel**
-
-**Judul Wiki Rekomendasi:**  
-**Kelemahan Sistem Senjata Operasional Dolphin-Class: Titik Rawan di Second-Strike Capability Zionis**
+ **Kelemahan Sistem Senjata Operasional Dolphin-Class: Titik Rawan di Second-Strike Capability Zionis**
 
 Kapal Selam Dolphin (termasuk Dolphin II) adalah salah satu aset paling rahasia Israel. Dibangun Jerman, diesel-electric dengan AIP (pada varian II), dilengkapi 10 tabung torpedo (6×533mm + 4×650mm besar). Senjata utama: DM2A4 torpedo (Jerman), Harpoon anti-kapal, dan dugaan Popeye Turbo SLCM (submarine-launched cruise missile) yang diyakini mampu membawa hulu ledak nuklir.
 
