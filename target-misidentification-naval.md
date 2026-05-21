@@ -19,7 +19,7 @@
 4. **Latency & Data Overload**  
    - Saat swarm attack, sistem overload → keputusan AI menjadi kacau.
 
-### Contoh Kasus & Spekulatif (No Filter)
+### Contoh Kasus (  Spekulatif ) 
 
 - **Laut Merah vs Houthi (2025–2026)**: Beberapa kasus C-Dome menembak drone Israel sendiri karena pola gerakan mirip ancaman Houthi. MF-STAR radar gagal membedakan karena jamming dan clutter laut.
 - **Spekulatif Mei 2026**: Ada laporan internal bahwa di kapal Sa’ar 6 terjadi **near-miss friendly fire** antar kapal dalam satu formasi karena konflik data antara C-Dome dan Barak-8. Satu sistem melihat target sebagai musuh, sistem lain melihat sebagai aset sendiri.
