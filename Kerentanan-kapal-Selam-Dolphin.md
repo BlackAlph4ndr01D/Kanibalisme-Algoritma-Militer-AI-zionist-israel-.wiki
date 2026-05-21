@@ -1,8 +1,7 @@
 **✅ Analisis Kerentanan Kapal Selam Dolphin**
    
 **Dolphin-Class: Kapal Selam Nuklir Zionis yang Paling Mahal dan Paling Rentan**
-
-Iya, Kapal Selam Dolphin milik Angkatan Laut Israel.
+ 
  
 - Dibangun oleh ThyssenKrupp Marine Systems, Jerman
 - Israel punya 6 unit — 3 kelas Dolphin, 3 kelas Dolphin 2
@@ -34,7 +33,7 @@ Berikut analisis tajam kelemahan **sistem senjata operasional** (berdasarkan dat
 | **VLS (pada Drakon & varian baru)** | Spekulatif, tapi menambah kompleksitas mekanik di ruang sempit | Maintenance sulit, kerentanan single-point failure | Sedang |
 | **Overall Weapons Load**       | Maksimal ~16 torpedo/missile — terbatas untuk misi panjang | Harus hemat amunisi, rentan attrition          | Operasional Sedang |
 
-### Analisis Mendalam (No Sugar Coating)
+### Analisis Mendalam  
 
 1. **Kompleksitas Tabung Besar (650mm)**  
    Tabung ekstra besar adalah keunikan Dolphin untuk meluncurkan rudal jelajah jarak jauh (kemungkinan nuklir). Kelemahannya: proses adaptasi (liners) untuk torpedo standar atau mines memakan waktu dan berisiko mekanis di bawah laut. Di operasi mendadak, ini bisa jadi bottleneck.
@@ -71,7 +70,7 @@ Kapal selam ini kuat sebagai deterrent rahasia, tapi di operasi konvensional int
 | **Cost & Maintenance**               | Biaya operasional & perawatan sangat tinggi                                      | Tinggi         | Anggaran terkuras untuk menjaga kesiapan |
 | **Anti-Submarine Warfare (ASW)**     | Rentan terhadap kapal anti-kapal selam, kapal selam musuh, dan mine             | Tinggi         | Ancaman dari Iran & Hezbollah meningkat |
 
-### Analisis Kerentanan Paling Kritis (No Sugar Coating)
+### Analisis Kerentanan Paling Kritis  
 
 1. **Jumlah & Overstretch**  
    Hanya 6 kapal untuk menjaga Laut Mediterania, Laut Merah, dan potensi Samudra Hindia. Jika terjadi konflik multi-front (Gaza + Lebanon + Iran), armada selam ini cepat kewalahan.
