@@ -66,7 +66,7 @@ Kemungkinan arah investigasi (bukan kesimpulan resmi):
 - Desain arming: munisi tetap armed setelah loss-link / power-off RC.
 - Fuze sensitif impact/getaran setelah crash.
 - Kerusakan mekanis saat jatuh mengubah state safety.
-- Cacat batch / quality control pada kelas [Atalef](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Drone-Atalef).
+- Cacat batch / quality control pada kelas Atalef.
 
 Media belum mempublikasikan laporan teknis final IDF.
 
@@ -121,3 +121,5 @@ Jangan digabung dengan kegagalan Lavender/Gospel: domain berbeda (kill-list vs F
 Atalef mengalami rantai gagal: crash di pos kawan saat takeoff, remote dimatikan tetapi muatan tetap meledak saat dipindahkan, tanpa EOD. Kelas drone ini sudah punya riwayat gagal ledak di target dan ledakan saat diperiksa pasukan (2025). Titik teknis paling kritis yang belum dijelaskan publik adalah **kegagalan safe-arm setelah RC off**. Sampai laporan investigasi IDF keluar, ini dikategorikan **kegagalan reliabilitas munisi + prosedur handling UXO**, bukan kegagalan AI targeting strategis.
 
 Sumber: Times of Israel, Jerusalem Post, Israel National News, N12 — 25–27 Sep 2026.
+
+## [Drone Atalef](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Drone-Atalef)
