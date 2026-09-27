@@ -62,8 +62,8 @@ Ini **bukan** “sistem crash / bug baru 2026”. Ini penguatan publik atas pola
 ### 4. Ringkas untuk arsip
 
 **Baru secara publik (2026):**  
-- Wawancara/analisis akademik yang **mengulang dan menajamkan** temuan 2024 (error ~10%, volume, oversight tipis, collateral sebagai parameter).  
-- Pengakuan/liputan soal **error facial recognition & chatbot** intel (salah ID, gagal slang).  
+- Wawancara/analisis akademik yang **mengulang dan menajamkan** temuan 2024 ([[error ~10%, volume, oversight tipis, collateral sebagai parameter]]).  
+- Pengakuan/liputan soal **[[error facial recognition & chatbot]]** intel (salah ID, gagal slang).  
 - Kegagalan **David’s Sling** di medan — fakta terbuka, bukan AI kill-list.
 
 **Bukan info baru:**  
